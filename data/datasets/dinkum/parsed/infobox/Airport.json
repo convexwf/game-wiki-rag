@@ -1,0 +1,46 @@
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T11:26:33.880390+00:00",
+  "content": {
+    "infobox": [
+      {
+        "title": "Airport",
+        "fields": [
+          {
+            "label": "Type",
+            "value": "Building"
+          },
+          {
+            "label": "Dimensions",
+            "value": "6x5"
+          },
+          {
+            "label": "Open Hours",
+            "value": "Sunday"
+          },
+          {
+            "label": "Occupants",
+            "value": "Nancy"
+          },
+          {
+            "label": "Source",
+            "value": "Fletch\nAirport Deed"
+          },
+          {
+            "label": "Deed Price",
+            "value": "2,500,000"
+          },
+          {
+            "label": "Update",
+            "value": "Summer Sun Update"
+          }
+        ]
+      }
+    ]
+  }
+}

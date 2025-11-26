@@ -1,0 +1,33 @@
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T11:26:33.880390+00:00",
+  "content": {
+    "sections": [
+      {
+        "header": "Overview",
+        "content": "The player can unlock access to the Island Reef by obtaining the Airport Deed from Fletch from Year 2 after 11 NPCs have moved in. This will put the town into 2,500,000 debt.\n\nIt can be placed anywhere in a 6x5 level area and is able to be moved by talking to Fletch about the town.\n\nThe Airport offers day trips on Sundays and is operated by Nancy."
+      },
+      {
+        "header": "Deed[\n]",
+        "content": "The Airport Deed is acquired from Fletch from Year 2 after all NPCs have moved in.\n\nFletch will give the player the deed to decide where to place it. Construction will not start until all the required materials have been placed inside the deposit box on the build site.\n\nThere is a donation box in the Base Tent/Town Hall to pay off the Town Debt.\n\nAll debts need to be paid off in full before another deed can be applied for.\n\nAfter construction commences it will take 2 nights to complete."
+      },
+      {
+        "header": "Recipe[\n]",
+        "content": "Building materials required once placed. Select Track Recipe Requirements for them to appear in the Journal."
+      },
+      {
+        "header": "Going Up[\n]",
+        "content": "To travel to Island Reef, a  Boarding Pass must be purchased at the Airport from Nancy on a Sunday for 250,000.\n\nThere are two posters in the airship on the Pilot's door:\n\n- Top: Crew Only\n- Bottom: Boarding Pass\n\nWith a boarding pass in the player's inventory, activate the airship flight by selecting \"Use\" on the Pilot's door. Items, such as storage boxes, may not be placed in the airship, but large carriable items that are dropped on the floor will stay in the airship while travelling. The player can thus drop any Aquamarines in the airship to bring back with them."
+      },
+      {
+        "header": "Moving a Building[]",
+        "content": "To move a building, visit Fletch, select Lets talk about the town and I want to move a building.\n\n- The deed list provided is for the buildings currently in the town. Select the one to relocate.\n- Relocating a building will put the town 25,000 in debt.\n- Place the deed down in the new location. (Note: The new building placement cannot occupy the same area as the current building so the player must move the building to a vacant spot large enough for it first, then move it again if they wanted to move a building 1 tile or so over.)\n- Remove all carriables from inside a building before moving, otherwise these items will be left in the void.\n- To move the host's house, speak to Fletch \"About my house ...\". Refer to House for more information.\n- Furniture and placed items inside the house/guest house do not rotate with a new orientation.\n- The building will be moved over night.\n- No additional materials are required.\n- All the materials are here. Construction will start tomorrow.\n- If a building is already being relocated, this needs to conclude before another building can be moved."
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "content": {
+    "wikitext": "{{PageLinks|Nancy|Airport|Island Reef}}\n{{Building\n| title         = Airport\n| image         = Airport.png\n| caption       = \n| type          = [[Buildings|Building]]\n| dimensions    = 6x5 \n| open          = Sunday \n| closed        = \n| occupants     = Nancy \n| source        = [[Fletch]]<br/>[[File:Inv Airport Deed.png|25px]] Airport Deed\n| update        = [[:Category:Summer Sun Update|Summer Sun Update]]\n| buy           = 2500000\n| id            = 1324\n}}\n__TOC__\nThe player can unlock access to the [[Island Reef]] by obtaining the [[Airport Deed]] from [[Fletch]] from Year 2 after 11 [[NPCs]] have moved in.  This will put the town into {{Dinks|2500000}} debt.\n\nIt can be placed anywhere in a 6x5 level area and is able to be moved by talking to [[Fletch]] about the town.\n\nThe Airport offers day trips on Sundays and is operated by [[Nancy]].\n\n\n==Deed==\nThe [[File:Inv Airport Deed.png|25px]] '''Airport Deed''' is acquired from [[Fletch]] from Year 2 after all NPCs have moved in.\n\n[[Fletch]] will give the player the deed to decide where to place it. Construction will not start until all the required materials have been placed inside the deposit box on the build site.\n\nThere is a donation box in the [[Base Tent]]/[[Town Hall]] to pay off the Town Debt.\n\nAll debts need to be paid off in full before another deed can be applied for.\n\nAfter construction commences it will take 2 nights to complete.\n\n==Recipe==\nBuilding materials required once placed. Select ''Track Recipe Requirements'' for them to appear in the Journal.\n{| class=\"sortable fandom-table\"\n!Source\n!Deed\n!Input\n!Time\n!Output\n!Town Debt\n|-\n|{{Link|Fletch|icon=NPC Fletch.png}}\n|{{Link|Airport Deed|icon=Inv Airport Deed.png}}\n|<small>Building materials required once placed</small><br/>\n25 {{Link|Gum Wood Plank|icon=Inv Gum Wood Plank.png}}<br/>\n25 {{Link|Palm Wood Plank|icon=Inv Palm Wood Plank.png}}<br/>\n15 {{Link|Bag of Cement|icon=Inv Bag of Cement.png}}<br/>\n10 {{Link|Iron Bar|icon=Inv Iron Bar.png}}<br/>\n10 {{Link|Copper Bar|icon=Inv Copper Bar.png}}<br/>\n10 {{Link|Quartz Crystal|icon=Inv Quartz Crystal.png}}<br/>\n5 {{Link|Cloth|icon=Inv Cloth.png}}\n|2 nights\n|[[Airport]]\n|{{Dinks|2500000}}\n|}\n\n==Going Up==\nTo travel to [[Island Reef]], a {{link|Boarding Pass|icon=Inv Boarding Pass.png|size=40px}} must be purchased at the [[Airport]] from [[Nancy]] on a Sunday for {{Dinks|250000}}. \n\nThere are two posters in the airship on the Pilot's door:\n*Top: Crew Only\n*Bottom: Boarding Pass\n\nWith a boarding pass in the player's inventory, activate the airship flight by selecting \"Use\" on the Pilot's door. Items, such as storage boxes, may not be placed in the airship, but large carriable items that are dropped on the floor will stay in the airship while travelling. The player can thus drop any [[Aquamarine]]s in the airship to bring back with them. \n\n<gallery captionalign=\"center\" bordersize=\"none\" widths=\"300px\">\nAirport Exterior.png|Airport Exterior\nAirport Interior Label.png|Airport Interior\nAirship Inside.png|Airship Inside\n</gallery>\n\n{{MoveBuildingText}}\n\n{{Navbox Buildings}}\n[[Category:Buildings]]\n[[Category:Summer Sun Update]]",
+    "html": "<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><table class=\"wikitable\" style=\"width:95%\">\n\n<tbody><tr>\n<th style=\"width:33%\"><a href=\"/wiki/Nancy\" title=\"Nancy\">Nancy</a></th>\n<th style=\"border-left:2px dotted; width:33%\"><strong class=\"mw-selflink selflink\">Airport</strong></th>\n<th style=\"border-left:2px dotted; width:33%\"><a href=\"/wiki/Island_Reef\" title=\"Island Reef\">Island Reef</a>\n</th></tr></tbody></table>\n<p>\n<aside role=\"region\" class=\"portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-default type-Building\">\n<h2 class=\"pi-item pi-item-spacing pi-title pi-secondary-background\" data-source=\"title\">Airport</h2>\n\n\t<section class=\"pi-item pi-panel pi-border-color wds-tabber\">\n\t\t\n\t\t\n\t\t\t<div class=\"wds-tabs__wrapper\">\n\t\t\t\t<ul class=\"wds-tabs\">\n\t\t\t\t\t\n\t\t\t\t\t\t<li class=\"wds-tabs__tab wds-is-current\">\n\t\t\t\t\t\t\t<div class=\"wds-tabs__tab-label\">\n\t\t\t\t\t\t\t\tPicture\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\n\t\t\n\t\t\t<div class=\"wds-tab__content wds-is-current\">\n\t\t\t\t\n<figure class=\"pi-item pi-image\" data-source=\"image\">\n\t<a href=\"https://static.wikia.nocookie.net/dinkum/images/f/fb/Airport.png/revision/latest?cb=20231123215509\" class=\"image image-thumbnail\" title=\"Airport\">\n\t\t<img src=\"https://static.wikia.nocookie.net/dinkum/images/f/fb/Airport.png/revision/latest/scale-to-width-down/268?cb=20231123215509\" srcset=\"https://static.wikia.nocookie.net/dinkum/images/f/fb/Airport.png/revision/latest/scale-to-width-down/268?cb=20231123215509 1x, https://static.wikia.nocookie.net/dinkum/images/f/fb/Airport.png/revision/latest?cb=20231123215509 2x\" class=\"pi-image-thumbnail\" data-relevant=\"1\" alt=\"Airport\" width=\"270\" height=\"324\" data-image-key=\"Airport.png\" data-image-name=\"Airport.png\" />\n\t\t\n\t</a>\n\t\n</figure>\n\n\t\t\t</div>\n\t\t\n\t</section>\n\n\n\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"type\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Type</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><a href=\"/wiki/Buildings\" class=\"mw-redirect\" title=\"Buildings\">Building</a></div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"dimensions\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Dimensions</h3>\n\t\n\t<div class=\"pi-data-value pi-font\">6x5</div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"open\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Open Hours</h3>\n\t\n\t<div class=\"pi-data-value pi-font\">Sunday</div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"occupants\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Occupants</h3>\n\t\n\t<div class=\"pi-data-value pi-font\">Nancy</div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"source\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Source</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a><br /><span typeof=\"mw:File\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/1/16/Inv_Airport_Deed.png/revision/latest?cb=20231118022126\" class=\"mw-file-description image\"><img alt=\"Inv Airport Deed\" src=\"https://static.wikia.nocookie.net/dinkum/images/1/16/Inv_Airport_Deed.png/revision/latest/scale-to-width-down/25?cb=20231118022126\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element\" data-image-name=\"Inv Airport Deed.png\" data-image-key=\"Inv_Airport_Deed.png\" data-relevant=\"0\" /></a></span> Airport Deed</div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"buy\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Deed Price</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" /></a></span> 2,500,000</div>\n</div>\n<section class=\"pi-item pi-group pi-border-color pi-collapse pi-collapse-open\">\n\t<h2 class=\"pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background\">Information</h2>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"update\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Update</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><a href=\"/wiki/Category:Summer_Sun_Update\" title=\"Category:Summer Sun Update\">Summer Sun Update</a></div>\n</div>\n\n</section>\n</aside>\n\n</p>\n<div id=\"toc\" class=\"toc\" role=\"navigation\" aria-labelledby=\"mw-toc-heading\"><input type=\"checkbox\" role=\"button\" id=\"toctogglecheckbox\" class=\"toctogglecheckbox\" style=\"display:none\" /><div class=\"toctitle\" lang=\"en\" dir=\"ltr\"><h2 id=\"mw-toc-heading\">Contents</h2><span class=\"toctogglespan\"><label class=\"toctogglelabel\" for=\"toctogglecheckbox\"></label></span></div>\n<ul>\n<li class=\"toclevel-1 tocsection-1\"><a href=\"#Deed\"><span class=\"tocnumber\">1</span> <span class=\"toctext\">Deed</span></a></li>\n<li class=\"toclevel-1 tocsection-2\"><a href=\"#Recipe\"><span class=\"tocnumber\">2</span> <span class=\"toctext\">Recipe</span></a></li>\n<li class=\"toclevel-1 tocsection-3\"><a href=\"#Going_Up\"><span class=\"tocnumber\">3</span> <span class=\"toctext\">Going Up</span></a></li>\n<li class=\"toclevel-1\"><a href=\"#Moving_a_Building\"><span class=\"tocnumber\">4</span> <span class=\"toctext\">Moving a Building</span></a></li>\n</ul>\n</div>\n\n<p>The player can unlock access to the <a href=\"/wiki/Island_Reef\" title=\"Island Reef\">Island Reef</a> by obtaining the <a href=\"/wiki/Airport_Deed\" class=\"mw-redirect\" title=\"Airport Deed\">Airport Deed</a> from <a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a> from Year 2 after 11 <a href=\"/wiki/NPCs\" title=\"NPCs\">NPCs</a> have moved in.  This will put the town into <span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" /></a></span> 2,500,000 debt.\n</p><p>It can be placed anywhere in a 6x5 level area and is able to be moved by talking to <a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a> about the town.\n</p><p>The Airport offers day trips on Sundays and is operated by <a href=\"/wiki/Nancy\" title=\"Nancy\">Nancy</a>.\n</p><p><br />\n</p>\n<h2><span class=\"mw-headline\" id=\"Deed\">Deed</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAirport%3Fveaction%3Dedit%26section%3D1&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>The <span typeof=\"mw:File\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/1/16/Inv_Airport_Deed.png/revision/latest?cb=20231118022126\" class=\"mw-file-description image\"><img alt=\"Inv Airport Deed\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Airport Deed.png\" data-image-key=\"Inv_Airport_Deed.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/1/16/Inv_Airport_Deed.png/revision/latest/scale-to-width-down/25?cb=20231118022126\" /></a></span> <b>Airport Deed</b> is acquired from <a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a> from Year 2 after all NPCs have moved in.\n</p><p><a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a> will give the player the deed to decide where to place it. Construction will not start until all the required materials have been placed inside the deposit box on the build site.\n</p><p>There is a donation box in the <a href=\"/wiki/Base_Tent\" title=\"Base Tent\">Base Tent</a>/<a href=\"/wiki/Town_Hall\" title=\"Town Hall\">Town Hall</a> to pay off the Town Debt.\n</p><p>All debts need to be paid off in full before another deed can be applied for.\n</p><p>After construction commences it will take 2 nights to complete.\n</p>\n<h2><span class=\"mw-headline\" id=\"Recipe\">Recipe</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAirport%3Fveaction%3Dedit%26section%3D2&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>Building materials required once placed. Select <i>Track Recipe Requirements</i> for them to appear in the Journal.\n</p>\n<table class=\"sortable fandom-table\">\n<tbody><tr>\n<th>Source\n</th>\n<th>Deed\n</th>\n<th>Input\n</th>\n<th>Time\n</th>\n<th>Output\n</th>\n<th>Town Debt\n</th></tr>\n<tr>\n<td><span typeof=\"mw:File\"><a href=\"/wiki/Fletch\" title=\"Fletch\"><img alt=\"NPC Fletch\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"NPC Fletch.png\" data-image-key=\"NPC_Fletch.png\" data-relevant=\"1\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/c/c4/NPC_Fletch.png/revision/latest/scale-to-width-down/40?cb=20231117213910\" /></a></span>&#160;<a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a>\n</td>\n<td><span typeof=\"mw:File\"><a href=\"/wiki/Airport_Deed\" title=\"Airport Deed\"><img alt=\"Inv Airport Deed\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Airport Deed.png\" data-image-key=\"Inv_Airport_Deed.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/1/16/Inv_Airport_Deed.png/revision/latest/scale-to-width-down/40?cb=20231118022126\" /></a></span>&#160;<a href=\"/wiki/Airport_Deed\" class=\"mw-redirect\" title=\"Airport Deed\">Airport Deed</a>\n</td>\n<td><small>Building materials required once placed</small><br />\n<p>25 <span typeof=\"mw:File\"><a href=\"/wiki/Gum_Wood_Plank\" title=\"Gum Wood Plank\"><img alt=\"Inv Gum Wood Plank\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Gum Wood Plank.png\" data-image-key=\"Inv_Gum_Wood_Plank.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/3/38/Inv_Gum_Wood_Plank.png/revision/latest/scale-to-width-down/40?cb=20241029213118\" /></a></span>&#160;<a href=\"/wiki/Gum_Wood_Plank\" title=\"Gum Wood Plank\">Gum Wood Plank</a><br />\n25 <span typeof=\"mw:File\"><a href=\"/wiki/Palm_Wood_Plank\" title=\"Palm Wood Plank\"><img alt=\"Inv Palm Wood Plank\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Palm Wood Plank.png\" data-image-key=\"Inv_Palm_Wood_Plank.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/3/39/Inv_Palm_Wood_Plank.png/revision/latest/scale-to-width-down/40?cb=20241029213503\" /></a></span>&#160;<a href=\"/wiki/Palm_Wood_Plank\" title=\"Palm Wood Plank\">Palm Wood Plank</a><br />\n15 <span typeof=\"mw:File\"><a href=\"/wiki/Bag_of_Cement\" title=\"Bag of Cement\"><img alt=\"Inv Bag of Cement\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Bag of Cement.png\" data-image-key=\"Inv_Bag_of_Cement.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/e/eb/Inv_Bag_of_Cement.png/revision/latest/scale-to-width-down/40?cb=20241028101557\" /></a></span>&#160;<a href=\"/wiki/Bag_of_Cement\" title=\"Bag of Cement\">Bag of Cement</a><br />\n10 <span typeof=\"mw:File\"><a href=\"/wiki/Iron_Bar\" title=\"Iron Bar\"><img alt=\"Inv Iron Bar\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Iron Bar.png\" data-image-key=\"Inv_Iron_Bar.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/b/b0/Inv_Iron_Bar.png/revision/latest/scale-to-width-down/40?cb=20241028102746\" /></a></span>&#160;<a href=\"/wiki/Iron_Bar\" title=\"Iron Bar\">Iron Bar</a><br />\n10 <span typeof=\"mw:File\"><a href=\"/wiki/Copper_Bar\" title=\"Copper Bar\"><img alt=\"Inv Copper Bar\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Copper Bar.png\" data-image-key=\"Inv_Copper_Bar.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/7/7a/Inv_Copper_Bar.png/revision/latest/scale-to-width-down/40?cb=20241028102633\" /></a></span>&#160;<a href=\"/wiki/Copper_Bar\" title=\"Copper Bar\">Copper Bar</a><br />\n10 <span typeof=\"mw:File\"><a href=\"/wiki/Quartz_Crystal\" title=\"Quartz Crystal\"><img alt=\"Inv Quartz Crystal\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Quartz Crystal.png\" data-image-key=\"Inv_Quartz_Crystal.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/5/5a/Inv_Quartz_Crystal.png/revision/latest/scale-to-width-down/40?cb=20231122083840\" /></a></span>&#160;<a href=\"/wiki/Quartz_Crystal\" title=\"Quartz Crystal\">Quartz Crystal</a><br />\n5 <span typeof=\"mw:File\"><a href=\"/wiki/Cloth\" title=\"Cloth\"><img alt=\"Inv Cloth\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Cloth.png\" data-image-key=\"Inv_Cloth.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/8/8f/Inv_Cloth.png/revision/latest/scale-to-width-down/40?cb=20241028105431\" /></a></span>&#160;<a href=\"/wiki/Cloth\" title=\"Cloth\">Cloth</a>\n</p>\n</td>\n<td>2 nights\n</td>\n<td><strong class=\"mw-selflink selflink\">Airport</strong>\n</td>\n<td><span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" /></a></span> 2,500,000\n</td></tr></tbody></table>\n<h2><span class=\"mw-headline\" id=\"Going_Up\">Going Up</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAirport%3Fveaction%3Dedit%26section%3D3&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>To travel to <a href=\"/wiki/Island_Reef\" title=\"Island Reef\">Island Reef</a>, a <span typeof=\"mw:File\"><a href=\"/wiki/Boarding_Pass\" title=\"Boarding Pass\"><img alt=\"Inv Boarding Pass\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Boarding Pass.png\" data-image-key=\"Inv_Boarding_Pass.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/f/f6/Inv_Boarding_Pass.png/revision/latest/scale-to-width-down/40?cb=20231118022129\" /></a></span>&#160;<a href=\"/wiki/Boarding_Pass\" title=\"Boarding Pass\">Boarding Pass</a> must be purchased at the <strong class=\"mw-selflink selflink\">Airport</strong> from <a href=\"/wiki/Nancy\" title=\"Nancy\">Nancy</a> on a Sunday for <span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" /></a></span> 250,000. \n</p><p>There are two posters in the airship on the Pilot's door:\n</p>\n<ul><li>Top: Crew Only</li>\n<li>Bottom: Boarding Pass</li></ul>\n<p>With a boarding pass in the player's inventory, activate the airship flight by selecting \"Use\" on the Pilot's door. Items, such as storage boxes, may not be placed in the airship, but large carriable items that are dropped on the floor will stay in the airship while travelling. The player can thus drop any <a href=\"/wiki/Aquamarine\" class=\"mw-redirect\" title=\"Aquamarine\">Aquamarines</a> in the airship to bring back with them. \n</p>\n<div id=\"gallery-0\" hash=\"beea5e52979c2285e4b84b77296ad0d6\" data-seq-no=\"0\" class=\"wikia-gallery wikia-gallery-caption-below wikia-gallery-position-left wikia-gallery-spacing-medium wikia-gallery-border-none wikia-gallery-captions-center wikia-gallery-caption-size-medium\"><div class=\"wikia-gallery-caption\"></div><div class=\"wikia-gallery-item\" style=\"width:300px; \"><div class=\"thumb\" style=\"height:300px;\"><div class=\"gallery-image-wrapper accent\" id=\"Airport_Exterior-png\" style=\"position: relative; height:299px; width:277px; top:0.5px;\"><a class=\"image lightbox\" href=\"/wiki/File:Airport_Exterior.png\" title=\"Airport Exterior.png (351 KB)\" style=\"height:299px; width:277px;\"><noscript><img style=\"\" src=\"https://static.wikia.nocookie.net/dinkum/images/a/a7/Airport_Exterior.png/revision/latest/scale-to-width-down/278?cb=20240530022051\" title=\"Airport Exterior.png (351 KB)\" class=\"thumbimage\" alt=\"Airport Exterior\" height=\"300\" width=\"300\" data-image-name=\"Airport Exterior.png\" data-image-key=\"Airport_Exterior.png\" data-relevant=\"1\" data-caption=\"Airport Exterior\"></noscript><img style=\"\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" title=\"Airport Exterior.png (351 KB)\" class=\"thumbimage lazyload\" alt=\"Airport Exterior\" height=\"300\" width=\"300\" data-image-name=\"Airport Exterior.png\" data-image-key=\"Airport_Exterior.png\" data-relevant=\"1\" data-caption=\"Airport Exterior\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/a/a7/Airport_Exterior.png/revision/latest/scale-to-width-down/278?cb=20240530022051\" /></a></div></div><div class=\"lightbox-caption\" style=\"width:300px;\">Airport Exterior</div></div><div class=\"wikia-gallery-item\" style=\"width:300px; \"><div class=\"thumb\" style=\"height:300px;\"><div class=\"gallery-image-wrapper accent\" id=\"Airport_Interior_Label-png\" style=\"position: relative; height:201px; width:300px; top:49.5px;\"><a class=\"image lightbox\" href=\"/wiki/File:Airport_Interior_Label.png\" title=\"Airport Interior Label.png (767 KB)\" style=\"height:201px; width:300px;\"><noscript><img style=\"\" src=\"https://static.wikia.nocookie.net/dinkum/images/7/7c/Airport_Interior_Label.png/revision/latest/scale-to-width-down/300?cb=20231119002404\" title=\"Airport Interior Label.png (767 KB)\" class=\"thumbimage\" alt=\"Airport Interior\" height=\"300\" width=\"300\" data-image-name=\"Airport Interior Label.png\" data-image-key=\"Airport_Interior_Label.png\" data-relevant=\"1\" data-caption=\"Airport Interior\"></noscript><img style=\"\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" title=\"Airport Interior Label.png (767 KB)\" class=\"thumbimage lazyload\" alt=\"Airport Interior\" height=\"300\" width=\"300\" data-image-name=\"Airport Interior Label.png\" data-image-key=\"Airport_Interior_Label.png\" data-relevant=\"1\" data-caption=\"Airport Interior\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/7/7c/Airport_Interior_Label.png/revision/latest/scale-to-width-down/300?cb=20231119002404\" /></a></div></div><div class=\"lightbox-caption\" style=\"width:300px;\">Airport Interior</div></div><div class=\"wikia-gallery-item\" style=\"width:300px; \"><div class=\"thumb\" style=\"height:300px;\"><div class=\"gallery-image-wrapper accent\" id=\"Airship_Inside-png\" style=\"position: relative; height:259px; width:300px; top:20.5px;\"><a class=\"image lightbox\" href=\"/wiki/File:Airship_Inside.png\" title=\"Airship Inside.png (379 KB)\" style=\"height:259px; width:300px;\"><noscript><img style=\"\" src=\"https://static.wikia.nocookie.net/dinkum/images/6/6b/Airship_Inside.png/revision/latest/scale-to-width-down/300?cb=20231119003023\" title=\"Airship Inside.png (379 KB)\" class=\"thumbimage\" alt=\"Airship Inside\" height=\"300\" width=\"300\" data-image-name=\"Airship Inside.png\" data-image-key=\"Airship_Inside.png\" data-relevant=\"1\" data-caption=\"Airship Inside\"></noscript><img style=\"\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" title=\"Airship Inside.png (379 KB)\" class=\"thumbimage lazyload\" alt=\"Airship Inside\" height=\"300\" width=\"300\" data-image-name=\"Airship Inside.png\" data-image-key=\"Airship_Inside.png\" data-relevant=\"1\" data-caption=\"Airship Inside\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/6/6b/Airship_Inside.png/revision/latest/scale-to-width-down/300?cb=20231119003023\" /></a></div></div><div class=\"lightbox-caption\" style=\"width:300px;\">Airship Inside</div></div></div>\n<h2><span class=\"mw-headline\" id=\"Moving_a_Building\">Moving a Building</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>To move a building, visit <a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a>, select <i>Lets talk about the town</i> and <i>I want to move a building</i>.  \n</p>\n<ul><li>The <a href=\"/wiki/Deeds\" class=\"mw-redirect\" title=\"Deeds\">deed</a> list provided is for the buildings currently in the town. Select the one to relocate.</li>\n<li>Relocating a building will put the town <span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" /></a></span> 25,000 in debt.</li>\n<li>Place the deed down in the new location. <i>(Note: The new building placement cannot occupy the same area as the current building so the player must move the building to a vacant spot large enough for it first, then move it again if they wanted to move a building 1 tile or so over.)</i></li>\n<li>Remove all carriables from inside a building before moving, otherwise these items will be left in the void.</li>\n<li>To move the host's house, speak to Fletch \"About my house ...\". Refer to <a href=\"/wiki/House\" title=\"House\">House</a> for more information.</li>\n<li>Furniture and placed items inside the house/guest house do not rotate with a new orientation.</li>\n<li>The building will be moved over night.</li>\n<li>No additional materials are required.\n<ul><li><i>All the materials are here.</i> <i>Construction will start tomorrow.</i></li></ul></li>\n<li>If a building is already being relocated, this needs to conclude before another building can be moved.</li></ul>\n<p><br />\n</p>\n<table class=\"fandom-table\" style=\"width:100%; text-align:center;\">\n\n<tbody><tr>\n<th><a href=\"/wiki/Buildings\" class=\"mw-redirect\" title=\"Buildings\">Buildings <i>page</i></a> • <a href=\"/wiki/Category:Buildings\" title=\"Category:Buildings\">Category:Buildings</a>\n</th></tr>\n<tr>\n<td><strong class=\"mw-selflink selflink\">Airport</strong> • <a href=\"/wiki/Band_Stand\" title=\"Band Stand\">Band Stand</a> • <a href=\"/wiki/Bank\" title=\"Bank\">Bank</a> • <a href=\"/wiki/Base_Tent\" title=\"Base Tent\">Base Tent</a> • <a href=\"/wiki/Mine\" title=\"Mine\">Mine</a> • <a href=\"/wiki/Franklyn%27s_Lab\" title=\"Franklyn&#39;s Lab\">Franklyn's Lab</a> • <a href=\"/wiki/Guest_House\" title=\"Guest House\">Guest House</a> • <a href=\"/wiki/House\" title=\"House\">House</a> • <a href=\"/wiki/Irwin%27s_Barn\" title=\"Irwin&#39;s Barn\">Irwin's Barn</a> • <a href=\"/wiki/Island_Reef\" title=\"Island Reef\">Island Reef</a> • <a href=\"/wiki/Jimmy%27s_Boat\" title=\"Jimmy&#39;s Boat\">Jimmy's Boat</a> • <a href=\"/wiki/John%27s_Goods\" title=\"John&#39;s Goods\">John's Goods</a> • <a href=\"/wiki/Melvin_Furniture\" title=\"Melvin Furniture\">Melvin Furniture</a> • <a href=\"/wiki/Museum\" title=\"Museum\">Museum</a> • <a href=\"/wiki/Rayne%27s_Greenhouse\" title=\"Rayne&#39;s Greenhouse\">Rayne's Greenhouse</a> • <a href=\"/wiki/Sally%27s_Salon\" title=\"Sally&#39;s Salon\">Sally's Salon</a> • <a href=\"/wiki/Tent\" title=\"Tent\">Tent</a> • <a href=\"/wiki/Threadspace\" title=\"Threadspace\">Threadspace</a> • <a href=\"/wiki/Town_Bell\" title=\"Town Bell\">Town Bell</a> • <a href=\"/wiki/Town_Hall\" title=\"Town Hall\">Town Hall</a> • <a href=\"/wiki/Tuckerbox\" title=\"Tuckerbox\">Tuckerbox</a> • <a href=\"/wiki/Undergrove\" title=\"Undergrove\">Undergrove</a> • <a href=\"/wiki/Wish_Fountain\" title=\"Wish Fountain\">Wish Fountain</a>\n</td></tr></tbody></table>\n<!-- \nNewPP limit report\nCached time: 20251126101459\nCache expiry: 2592000\nReduced expiry: false\nComplications: [show‐toc]\nCPU time usage: 0.066 seconds\nReal time usage: 0.122 seconds\nPreprocessor visited node count: 399/1000000\nPost‐expand include size: 3449/2097152 bytes\nTemplate argument size: 555/2097152 bytes\nHighest expansion depth: 8/100\nExpensive parser function count: 0/100\nUnstrip recursion depth: 0/20\nUnstrip post‐expand size: 4458/5000000 bytes\n-->\n<!--\nTransclusion expansion time report (%,ms,calls,template)\n100.00%   70.523      1 -total\n 43.87%   30.942      1 Template:Building\n 36.05%   25.426      1 Template:Navbox_Buildings\n  6.38%    4.497      1 Template:PageLinks\n  4.52%    3.185      5 Template:Dinks\n  3.24%    2.285     10 Template:Link\n  2.95%    2.081      1 Template:MoveBuildingText\n  2.22%    1.565      2 Template:!!\n-->\n\n<!-- Saved in parser cache with key 1.43.1_prod_dinkum:pcache:idhash:5421-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251126101459 and revision id 46707. Rendering was triggered because: page-view\n -->\n</div>"
+  },
+  "metadata": {
+    "categories": [
+      {
+        "sortkey": "",
+        "category": "Buildings"
+      },
+      {
+        "sortkey": "",
+        "category": "Summer_Sun_Update"
+      }
+    ],
+    "links": [
+      {
+        "ns": 14,
+        "title": "Category:Summer Sun Update",
+        "exists": true
+      },
+      {
+        "ns": 14,
+        "title": "Category:Buildings",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Buildings",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fletch",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Airport Deed",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Gum Wood Plank",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Palm Wood Plank",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bag of Cement",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Iron Bar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Copper Bar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Quartz Crystal",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Cloth",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Boarding Pass",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Aquamarine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Band Stand",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bank",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Base Tent",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Deeds",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Franklyn's Lab",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Guest House",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "House",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Irwin's Barn",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Island Reef",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Jimmy's Boat",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "John's Goods",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Melvin Furniture",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Mine",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Museum",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "NPCs",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Nancy",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Rayne's Greenhouse",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sally's Salon",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tent",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Threadspace",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Town Bell",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Town Hall",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Tuckerbox",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Undergrove",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Wish Fountain",
+        "exists": true
+      }
+    ],
+    "templates": [
+      {
+        "ns": 10,
+        "title": "Template:PageLinks",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:!!",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Building",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Dinks",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Link",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:MoveBuildingText",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Navbox Buildings",
+        "exists": true
+      }
+    ],
+    "images": [
+      "Airport.png",
+      "Inv_Airport_Deed.png",
+      "Inv_Dinks.png",
+      "Airport_Exterior.png",
+      "Airport_Interior_Label.png",
+      "Airship_Inside.png",
+      "NPC_Fletch.png",
+      "Inv_Gum_Wood_Plank.png",
+      "Inv_Palm_Wood_Plank.png",
+      "Inv_Bag_of_Cement.png",
+      "Inv_Iron_Bar.png",
+      "Inv_Copper_Bar.png",
+      "Inv_Quartz_Crystal.png",
+      "Inv_Cloth.png",
+      "Inv_Boarding_Pass.png"
+    ]
+  }
+}

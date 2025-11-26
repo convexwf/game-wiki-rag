@@ -1,0 +1,107 @@
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T11:26:33.880390+00:00",
+  "content": {
+    "tables": [
+      {
+        "section": "Recipe[\n]",
+        "section_index": 2,
+        "table": {
+          "rows": [
+            [
+              {
+                "text": "Source",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Deed",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Input",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Time",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Output",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Town Debt",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Fletch",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Airport Deed",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Building materials required once placed\n\n25  Gum Wood Plank\n25  Palm Wood Plank\n15  Bag of Cement\n10  Iron Bar\n10  Copper Bar\n10  Quartz Crystal\n5  Cloth",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "2 nights",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Airport",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "2,500,000",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "section": "Moving a Building[]",
+        "section_index": 4,
+        "table": {
+          "rows": [
+            [
+              {
+                "text": "Buildings page • Category:Buildings",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Airport • Band Stand • Bank • Base Tent • Mine • Franklyn's Lab • Guest House • House • Irwin's Barn • Island Reef • Jimmy's Boat • John's Goods • Melvin Furniture • Museum • Rayne's Greenhouse • Sally's Salon • Tent • Threadspace • Town Bell • Town Hall • Tuckerbox • Undergrove • Wish Fountain",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

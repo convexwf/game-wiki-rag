@@ -1,7 +1,5 @@
 # RAG Project
 
-## Crawling Fandom Wiki Data
-
 ```txt
 |-- Subdomain: dinkum/Stardew Valley
 |   |-- raw/
@@ -10,8 +8,23 @@
 |       |-- pages/
 |           |-- title_1.json
 |           |-- title_2.json
+|     | -- ... |
+| --- | ------ |parsed/
+|       |-- infobox/
+|           |-- title_1.json
+|           |-- title_2.json
+|           |-- ...
+|       |-- tables/
+|           |-- title_1.json
+|           |-- title_2.json
+|           |-- ...
+|       |-- sections/
+|           |-- title_1.json
+|           |-- title_2.json
 |           |-- ...
 ```
+
+## Crawling Fandom Wiki Data
 
 `{SUBDOMAIN}/raw/metadata/page_list.json`
 
