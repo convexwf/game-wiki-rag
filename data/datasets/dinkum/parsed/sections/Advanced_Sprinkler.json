@@ -1,0 +1,33 @@
+{
+  "theme": "dinkum",
+  "title": "Advanced Sprinkler",
+  "url": "https://dinkum.fandom.com/wiki/Advanced_Sprinkler",
+  "pageid": 1311,
+  "revid": 47193,
+  "fetched_at": "2025-11-29T03:18:33.922265+00:00",
+  "parsed_at": "2025-11-29T11:51:19.430413+00:00",
+  "content": {
+    "sections": [
+      {
+        "header": "Overview",
+        "content": "The Advanced Sprinkler can be made at the Crafting Table after obtaining the Irrigation Licence Level 2 from Fletch.\n\nThe Advanced Sprinkler is a passive tool used in Farming. See the Plot Chart image for a visual layout of the Water Tank and Advanced Sprinkler."
+      },
+      {
+        "header": "Recipe[\n]",
+        "content": ""
+      },
+      {
+        "header": "Usage[\n]",
+        "content": "It waters in a 5x5 area around itself covering 24 tiles. Needs a Water Tank to operate. Can be used to water grass tiles to make grass tufts grow. The sprinkler only operates the first two hours of the morning, 7am to 9am."
+      },
+      {
+        "header": "Farm Plot Chart[\n]",
+        "content": "There are many different ways to lay out farming plots to utilise space or aesthetics. The player can lay out their farm plots however they want. Here are some different ones to help give an idea for layouts."
+      },
+      {
+        "header": "Guide to Farm, Sprinklers & Water Tanks layout[\n]",
+        "content": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "theme": "dinkum",
+  "title": "Advanced Sprinkler",
+  "url": "https://dinkum.fandom.com/wiki/Advanced_Sprinkler",
+  "pageid": 1311,
+  "revid": 47193,
+  "fetched_at": "2025-11-29T03:18:33.922265+00:00",
+  "parsed_at": "2025-11-29T11:51:19.430413+00:00",
+  "content": {
+    "tables": [
+      {
+        "section": "Recipe[\n]",
+        "section_index": 1,
+        "table": {
+          "rows": [
+            [
+              {
+                "text": "Source",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Input",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Output",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Crafting Table",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "1  Sprinkler\n5  Iron Bar\n4  Old Gear\n4  Old Spring\n1  Hot Cylinder",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "1  Advanced Sprinkler",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "section": "Usage[\n]",
+        "section_index": 2,
+        "table": {
+          "rows": [
+            [
+              {
+                "text": "Source",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Input",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Output",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Crafting Table",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "15  Bag of Cement\n\n1  Advanced Sprinkler",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "1  Large Cement Fountain",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

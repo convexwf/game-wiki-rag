@@ -1,0 +1,197 @@
+{
+  "theme": "dinkum",
+  "title": "Advanced Sprinkler",
+  "url": "https://dinkum.fandom.com/wiki/Advanced_Sprinkler",
+  "pageid": 1311,
+  "revid": 47193,
+  "fetched_at": "2025-11-29T03:18:33.922265+00:00",
+  "content": {
+    "wikitext": "{{PageLinks|Sprinkler|Advanced Sprinkler|Water Tank}}\n{{Item\n| title         = Advanced Sprinkler\n| image         = Advanced Sprinkler.png\n| imagecaption  = Waters crops automatically\n| type          = [[Equipment|Equipment]]\n| stackable     = Yes\n| id            = 749 \n| source        = [[Licences|Irrigation Licence Level 2]]<br />[[Crafting Recipes|Crafting]]\n| buy           = \n| sell          = 36788\n}}\nThe '''Advanced Sprinkler''' can be made at the [[Crafting Table]] after obtaining the [[Licences|Irrigation Licence Level 2]] from [[Fletch]].\n\nThe '''Advanced Sprinkler''' is a passive tool used in [[Farming]]. See the [[Farming#Plot Chart|Plot Chart image]] for a visual layout of the [[Water Tank]] and [[Advanced Sprinkler]].\n\n==Recipe==\n{| class=\"fandom-table\"\n!Source\n!Input\n!Output\n|-\n|{{Link|Crafting Table|icon=Inv Crafting Table.png}}\n|1 {{Link|Sprinkler|icon=Inv Sprinkler.png}}\n\n5 {{Link|Iron Bar|icon=Inv Iron Bar.png}}\n\n4 {{Link|Old Gear|icon=Inv Old Gear.png}}\n\n4 {{Link|Old Spring|icon=Inv Old Spring.png}}\n\n1 {{Link|Hot Cylinder|icon=Inv Hot Cylinder.png}}\n|1 {{Link|Advanced Sprinkler|icon=Inv Advanced Sprinkler.png}}\n|}\n==Usage ==\nIt waters in a 5x5 area around itself covering 24 tiles. Needs a [[Water Tank]] to operate. Can be used to water grass tiles to make grass tufts grow. The sprinkler only operates the first two hours of the morning, 7am to 9am.\n\n{| class=\"fandom-table\"\n!Source\n!Input\n!Output\n|-\n|{{Link|Crafting Table|icon=Inv Crafting Table.png}}\n|15 {{Link|Bag of Cement|icon=Inv Bag of Cement.png}}<br>\n1 {{Link|Advanced Sprinkler|icon=Inv Advanced Sprinkler.png}}\n|1 {{Link|Large Cement Fountain|icon=Inv Large Cement Fountain.png}}\n|}\n\n==Farm Plot Chart==\nThere are many different ways to lay out farming plots to utilise space or aesthetics. The player can lay out their farm plots however they want. Here are some different ones to help give an idea for layouts.\n\n[[File:Farming Plot Layouts.png|frameless|650x650px]]\n\n==Guide to Farm, Sprinklers & Water Tanks layout==\n{{#ev:youtube|https://www.youtube.com/watch?v=5qia2nMEiK8&t=10s||left|The Ultimate Guide to Dinkum Farm, Sprinklers & Water Tanks layout!<br />''Courtesy of KD Gentlemen''}}\n\n[[Category:Equipment]]\n[[Category:Crafting Table Recipes]]\n[[Category:Farming]]",
+    "html": "<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><table class=\"wikitable\" style=\"width:95%\">\n\n<tbody><tr>\n<th style=\"width:33%\"><a href=\"/wiki/Sprinkler\" title=\"Sprinkler\">Sprinkler</a></th>\n<th style=\"border-left:2px dotted; width:33%\"><strong class=\"mw-selflink selflink\">Advanced Sprinkler</strong></th>\n<th style=\"border-left:2px dotted; width:33%\"><a href=\"/wiki/Water_Tank\" title=\"Water Tank\">Water Tank</a>\n</th></tr></tbody></table>\n<p>\n<aside role=\"region\" class=\"portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-default type-Item\">\n<h2 class=\"pi-item pi-item-spacing pi-title pi-secondary-background\" data-source=\"name\">Advanced Sprinkler</h2>\n\n\t<section class=\"pi-item pi-panel pi-border-color wds-tabber\">\n\t\t\n\t\t\n\t\t\t<div class=\"wds-tabs__wrapper\">\n\t\t\t\t<ul class=\"wds-tabs\">\n\t\t\t\t\t\n\t\t\t\t\t\t<li class=\"wds-tabs__tab wds-is-current\">\n\t\t\t\t\t\t\t<div class=\"wds-tabs__tab-label\">\n\t\t\t\t\t\t\t\tPicture\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\n\t\t\t\t\t\t<li class=\"wds-tabs__tab\">\n\t\t\t\t\t\t\t<div class=\"wds-tabs__tab-label\">\n\t\t\t\t\t\t\t\tIcon\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</li>\n\t\t\t\t\t\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\n\t\t\n\t\t\t<div class=\"wds-tab__content wds-is-current\">\n\t\t\t\t\n<figure class=\"pi-item pi-image\" data-source=\"image\">\n\t<a href=\"https://static.wikia.nocookie.net/dinkum/images/b/b2/Advanced_Sprinkler.png/revision/latest?cb=20240417040709\" class=\"image image-thumbnail\" title=\"\">\n\t\t<img src=\"https://static.wikia.nocookie.net/dinkum/images/b/b2/Advanced_Sprinkler.png/revision/latest/scale-to-width-down/268?cb=20240417040709\" srcset=\"https://static.wikia.nocookie.net/dinkum/images/b/b2/Advanced_Sprinkler.png/revision/latest/scale-to-width-down/268?cb=20240417040709 1x, https://static.wikia.nocookie.net/dinkum/images/b/b2/Advanced_Sprinkler.png/revision/latest?cb=20240417040709 2x\" class=\"pi-image-thumbnail\" data-relevant=\"1\" alt=\"\" width=\"270\" height=\"324\" data-image-key=\"Advanced_Sprinkler.png\" data-image-name=\"Advanced Sprinkler.png\" />\n\t\t\n\t</a>\n\t<figcaption class=\"pi-item-spacing pi-caption\">Waters crops automatically</figcaption>\n</figure>\n\n\t\t\t</div>\n\t\t\n\t\t\t<div class=\"wds-tab__content\">\n\t\t\t\t\n<figure class=\"pi-item pi-image\" data-source=\"image1\">\n\t<a href=\"https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest?cb=20241006061029\" class=\"image image-thumbnail\" title=\"\">\n\t\t<img src=\"https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest?cb=20241006061029\" srcset=\"https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest?cb=20241006061029 1x, https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest?cb=20241006061029 2x\" class=\"pi-image-thumbnail\" data-relevant=\"1\" alt=\"\" width=\"128\" height=\"128\" data-image-key=\"Inv_Advanced_Sprinkler.png\" data-image-name=\"Inv Advanced Sprinkler.png\" />\n\t\t\n\t</a>\n\t<figcaption class=\"pi-item-spacing pi-caption\">Waters crops automatically</figcaption>\n</figure>\n\n\t\t\t</div>\n\t\t\n\t</section>\n\n\n\n<section class=\"pi-item pi-group pi-border-color pi-collapse pi-collapse-open\">\n\t<h2 class=\"pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background\">Details</h2>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"type\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Type</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><a href=\"/wiki/Equipment\" title=\"Equipment\">Equipment</a></div>\n</div>\n\n</section>\n<section class=\"pi-item pi-group pi-border-color pi-collapse pi-collapse-open\">\n\t<h2 class=\"pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background\">Obtaining</h2>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"source\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Source</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><a href=\"/wiki/Licences\" title=\"Licences\">Irrigation Licence Level 2</a><br /><a href=\"/wiki/Crafting_Recipes\" title=\"Crafting Recipes\">Crafting</a></div>\n</div>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"sell\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Base Selling Price</h3>\n\t\n\t<div class=\"pi-data-value pi-font\"><span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest?cb=20230620053036\" class=\"mw-file-description image\"><img alt=\"Inv Dinks\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"20\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Dinks.png\" data-image-key=\"Inv_Dinks.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/42/Inv_Dinks.png/revision/latest/scale-to-width-down/20?cb=20230620053036\" /></a></span> 36,788</div>\n</div>\n\n</section>\n<section class=\"pi-item pi-group pi-border-color pi-collapse pi-collapse-open\">\n\t<h2 class=\"pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background\">Information</h2>\n\n<div class=\"pi-item pi-data pi-item-spacing pi-border-color\" data-source=\"stackable\">\n\t\n\t\t<h3 class=\"pi-data-label pi-secondary-font\">Stackable</h3>\n\t\n\t<div class=\"pi-data-value pi-font\">Yes</div>\n</div>\n\n</section>\n</aside>\n\nThe <b>Advanced Sprinkler</b> can be made at the <a href=\"/wiki/Crafting_Table\" title=\"Crafting Table\">Crafting Table</a> after obtaining the <a href=\"/wiki/Licences\" title=\"Licences\">Irrigation Licence Level 2</a> from <a href=\"/wiki/Fletch\" title=\"Fletch\">Fletch</a>.\n</p><p>The <b>Advanced Sprinkler</b> is a passive tool used in <a href=\"/wiki/Farming\" title=\"Farming\">Farming</a>. See the <a href=\"/wiki/Farming#Plot_Chart\" title=\"Farming\">Plot Chart image</a> for a visual layout of the <a href=\"/wiki/Water_Tank\" title=\"Water Tank\">Water Tank</a> and <strong class=\"mw-selflink selflink\">Advanced Sprinkler</strong>.\n</p>\n<div id=\"toc\" class=\"toc\" role=\"navigation\" aria-labelledby=\"mw-toc-heading\"><input type=\"checkbox\" role=\"button\" id=\"toctogglecheckbox\" class=\"toctogglecheckbox\" style=\"display:none\" /><div class=\"toctitle\" lang=\"en\" dir=\"ltr\"><h2 id=\"mw-toc-heading\">Contents</h2><span class=\"toctogglespan\"><label class=\"toctogglelabel\" for=\"toctogglecheckbox\"></label></span></div>\n<ul>\n<li class=\"toclevel-1 tocsection-1\"><a href=\"#Recipe\"><span class=\"tocnumber\">1</span> <span class=\"toctext\">Recipe</span></a></li>\n<li class=\"toclevel-1 tocsection-2\"><a href=\"#Usage\"><span class=\"tocnumber\">2</span> <span class=\"toctext\">Usage</span></a></li>\n<li class=\"toclevel-1 tocsection-3\"><a href=\"#Farm_Plot_Chart\"><span class=\"tocnumber\">3</span> <span class=\"toctext\">Farm Plot Chart</span></a></li>\n<li class=\"toclevel-1 tocsection-4\"><a href=\"#Guide_to_Farm,_Sprinklers_&amp;_Water_Tanks_layout\"><span class=\"tocnumber\">4</span> <span class=\"toctext\">Guide to Farm, Sprinklers &amp; Water Tanks layout</span></a></li>\n</ul>\n</div>\n\n<h2><span class=\"mw-headline\" id=\"Recipe\">Recipe</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAdvanced_Sprinkler%3Fveaction%3Dedit%26section%3D1&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<table class=\"fandom-table\">\n<tbody><tr>\n<th>Source\n</th>\n<th>Input\n</th>\n<th>Output\n</th></tr>\n<tr>\n<td><span typeof=\"mw:File\"><a href=\"/wiki/Crafting_Table\" title=\"Crafting Table\"><img alt=\"Inv Crafting Table\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Crafting Table.png\" data-image-key=\"Inv_Crafting_Table.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/3/36/Inv_Crafting_Table.png/revision/latest/scale-to-width-down/40?cb=20241007033717\" /></a></span>&#160;<a href=\"/wiki/Crafting_Table\" title=\"Crafting Table\">Crafting Table</a>\n</td>\n<td>1 <span typeof=\"mw:File\"><a href=\"/wiki/Sprinkler\" title=\"Sprinkler\"><img alt=\"Inv Sprinkler\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Sprinkler.png\" data-image-key=\"Inv_Sprinkler.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/0/0e/Inv_Sprinkler.png/revision/latest/scale-to-width-down/40?cb=20241006092212\" /></a></span>&#160;<a href=\"/wiki/Sprinkler\" title=\"Sprinkler\">Sprinkler</a>\n<p>5 <span typeof=\"mw:File\"><a href=\"/wiki/Iron_Bar\" title=\"Iron Bar\"><img alt=\"Inv Iron Bar\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Iron Bar.png\" data-image-key=\"Inv_Iron_Bar.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/b/b0/Inv_Iron_Bar.png/revision/latest/scale-to-width-down/40?cb=20241028102746\" /></a></span>&#160;<a href=\"/wiki/Iron_Bar\" title=\"Iron Bar\">Iron Bar</a>\n</p><p>4 <span typeof=\"mw:File\"><a href=\"/wiki/Old_Gear\" title=\"Old Gear\"><img alt=\"Inv Old Gear\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Old Gear.png\" data-image-key=\"Inv_Old_Gear.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/9/90/Inv_Old_Gear.png/revision/latest/scale-to-width-down/40?cb=20241029201620\" /></a></span>&#160;<a href=\"/wiki/Old_Gear\" title=\"Old Gear\">Old Gear</a>\n</p><p>4 <span typeof=\"mw:File\"><a href=\"/wiki/Old_Spring\" title=\"Old Spring\"><img alt=\"Inv Old Spring\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Old Spring.png\" data-image-key=\"Inv_Old_Spring.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/1/11/Inv_Old_Spring.png/revision/latest/scale-to-width-down/40?cb=20241029201735\" /></a></span>&#160;<a href=\"/wiki/Old_Spring\" title=\"Old Spring\">Old Spring</a>\n</p><p>1 <span typeof=\"mw:File\"><a href=\"/wiki/Hot_Cylinder\" title=\"Hot Cylinder\"><img alt=\"Inv Hot Cylinder\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Hot Cylinder.png\" data-image-key=\"Inv_Hot_Cylinder.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/4/46/Inv_Hot_Cylinder.png/revision/latest/scale-to-width-down/40?cb=20241029201419\" /></a></span>&#160;<a href=\"/wiki/Hot_Cylinder\" title=\"Hot Cylinder\">Hot Cylinder</a>\n</p>\n</td>\n<td>1 <span typeof=\"mw:File\"><a href=\"/wiki/Advanced_Sprinkler\" title=\"Advanced Sprinkler\"><img alt=\"Inv Advanced Sprinkler\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Advanced Sprinkler.png\" data-image-key=\"Inv_Advanced_Sprinkler.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest/scale-to-width-down/40?cb=20241006061029\" /></a></span>&#160;<strong class=\"mw-selflink selflink\">Advanced Sprinkler</strong>\n</td></tr></tbody></table>\n<h2><span class=\"mw-headline\" id=\"Usage\">Usage</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAdvanced_Sprinkler%3Fveaction%3Dedit%26section%3D2&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>It waters in a 5x5 area around itself covering 24 tiles. Needs a <a href=\"/wiki/Water_Tank\" title=\"Water Tank\">Water Tank</a> to operate. Can be used to water grass tiles to make grass tufts grow. The sprinkler only operates the first two hours of the morning, 7am to 9am.\n</p>\n<table class=\"fandom-table\">\n<tbody><tr>\n<th>Source\n</th>\n<th>Input\n</th>\n<th>Output\n</th></tr>\n<tr>\n<td><span typeof=\"mw:File\"><a href=\"/wiki/Crafting_Table\" title=\"Crafting Table\"><img alt=\"Inv Crafting Table\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Crafting Table.png\" data-image-key=\"Inv_Crafting_Table.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/3/36/Inv_Crafting_Table.png/revision/latest/scale-to-width-down/40?cb=20241007033717\" /></a></span>&#160;<a href=\"/wiki/Crafting_Table\" title=\"Crafting Table\">Crafting Table</a>\n</td>\n<td>15 <span typeof=\"mw:File\"><a href=\"/wiki/Bag_of_Cement\" title=\"Bag of Cement\"><img alt=\"Inv Bag of Cement\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Bag of Cement.png\" data-image-key=\"Inv_Bag_of_Cement.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/e/eb/Inv_Bag_of_Cement.png/revision/latest/scale-to-width-down/40?cb=20241028101557\" /></a></span>&#160;<a href=\"/wiki/Bag_of_Cement\" title=\"Bag of Cement\">Bag of Cement</a><br />\n<p>1 <span typeof=\"mw:File\"><a href=\"/wiki/Advanced_Sprinkler\" title=\"Advanced Sprinkler\"><img alt=\"Inv Advanced Sprinkler\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Advanced Sprinkler.png\" data-image-key=\"Inv_Advanced_Sprinkler.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/e/e8/Inv_Advanced_Sprinkler.png/revision/latest/scale-to-width-down/40?cb=20241006061029\" /></a></span>&#160;<strong class=\"mw-selflink selflink\">Advanced Sprinkler</strong>\n</p>\n</td>\n<td>1 <span typeof=\"mw:File\"><a href=\"/wiki/Large_Cement_Fountain\" title=\"Large Cement Fountain\"><img alt=\"Inv Large Cement Fountain\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"40\" height=\"40\" class=\"mw-file-element lazyload\" data-image-name=\"Inv Large Cement Fountain.png\" data-image-key=\"Inv_Large_Cement_Fountain.png\" data-relevant=\"0\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/a/aa/Inv_Large_Cement_Fountain.png/revision/latest/scale-to-width-down/40?cb=20230529014725\" /></a></span>&#160;<a href=\"/wiki/Large_Cement_Fountain\" title=\"Large Cement Fountain\">Large Cement Fountain</a>\n</td></tr></tbody></table>\n<h2><span class=\"mw-headline\" id=\"Farm_Plot_Chart\">Farm Plot Chart</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAdvanced_Sprinkler%3Fveaction%3Dedit%26section%3D3&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<p>There are many different ways to lay out farming plots to utilise space or aesthetics. The player can lay out their farm plots however they want. Here are some different ones to help give an idea for layouts.\n</p><p><span typeof=\"mw:File/Frameless\"><a href=\"https://static.wikia.nocookie.net/dinkum/images/f/f4/Farming_Plot_Layouts.png/revision/latest?cb=20221129215856\" class=\"mw-file-description image\"><img alt=\"Farming Plot Layouts\" src=\"data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D\" decoding=\"async\" loading=\"lazy\" width=\"650\" height=\"511\" class=\"mw-file-element lazyload\" data-image-name=\"Farming Plot Layouts.png\" data-image-key=\"Farming_Plot_Layouts.png\" data-relevant=\"1\" data-src=\"https://static.wikia.nocookie.net/dinkum/images/f/f4/Farming_Plot_Layouts.png/revision/latest/scale-to-width-down/650?cb=20221129215856\" /></a></span>\n</p>\n<h2><span id=\"Guide_to_Farm.2C_Sprinklers_.26_Water_Tanks_layout\"></span><span class=\"mw-headline\" id=\"Guide_to_Farm,_Sprinklers_&amp;_Water_Tanks_layout\">Guide to Farm, Sprinklers &amp; Water Tanks layout</span><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a title=\"Sign in to edit\" class=\"mw-editsection-visualeditor\" data-tracking-label=\"log-in-edit-section\" data-action=\"edit-section\" href=\"https://auth.fandom.com/signin?redirect=https%3A%2F%2Fdinkum.fandom.com%2Fwiki%2FAdvanced_Sprinkler%3Fveaction%3Dedit%26section%3D4&amp;uselang=en\" data-testid=\"log-in-edit-section\"><svg class=\"wds-icon wds-icon-tiny\"><use xlink:href=\"#wds-icons-pencil-tiny\"></use></svg></a><span class=\"mw-editsection-bracket\">]</span></span></h2>\n<div class=\"thumb embedvideo  ev_left autoResize\" style=\"width: 408px;\">\n\t\t\t<div class=\"embedvideo autoResize\" style=\" width: 406px;\">\n\t\t\t\t<div class=\"embedvideowrap\" style=\"width: 400px;\">\n<p>\t\t\t\t\t<iframe title=\"Play video\" src=\"//www.youtube.com/embed/5qia2nMEiK8?\" width=\"400\" height=\"225\" style=\"border: none;\" allowfullscreen=\"true\" loading=\"lazy\"></iframe>\n</p>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"thumbcaption\">The Ultimate Guide to Dinkum Farm, Sprinklers &amp; Water Tanks layout!<br /><i>Courtesy of KD Gentlemen</i></div>\n\t\t\t</div>\n\t\t</div>\n<!-- \nNewPP limit report\nCached time: 20251127224647\nCache expiry: 1209600\nReduced expiry: false\nComplications: [show‐toc]\nCPU time usage: 0.112 seconds\nReal time usage: 0.128 seconds\nPreprocessor visited node count: 443/1000000\nPost‐expand include size: 1607/2097152 bytes\nTemplate argument size: 678/2097152 bytes\nHighest expansion depth: 8/100\nExpensive parser function count: 0/100\nUnstrip recursion depth: 0/20\nUnstrip post‐expand size: 557/5000000 bytes\n-->\n<!--\nTransclusion expansion time report (%,ms,calls,template)\n100.00%  103.994      1 -total\n 94.45%   98.224      1 Template:Item\n  3.11%    3.235      1 Template:PageLinks\n  1.96%    2.041     11 Template:Link\n  1.56%    1.622      1 Template:Dinks\n  1.04%    1.082      2 Template:!!\n-->\n\n<!-- Saved in parser cache with key 1.43.1_prod_dinkum:pcache:idhash:1311-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251127224647 and revision id 47193. Rendering was triggered because: page-view\n -->\n</div>"
+  },
+  "metadata": {
+    "categories": [
+      {
+        "sortkey": "",
+        "category": "Items"
+      },
+      {
+        "sortkey": "",
+        "category": "Equipment"
+      },
+      {
+        "sortkey": "",
+        "category": "Crafting_Table_Recipes"
+      },
+      {
+        "sortkey": "",
+        "category": "Farming"
+      }
+    ],
+    "links": [
+      {
+        "ns": 0,
+        "title": "Crafting Recipes",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Equipment",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Licences",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Crafting Table",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Sprinkler",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Iron Bar",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Old Gear",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Old Spring",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Hot Cylinder",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Advanced Sprinkler",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Bag of Cement",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Large Cement Fountain",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Farming",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Fletch",
+        "exists": true
+      },
+      {
+        "ns": 0,
+        "title": "Water Tank",
+        "exists": true
+      }
+    ],
+    "templates": [
+      {
+        "ns": 10,
+        "title": "Template:PageLinks",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:!!",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Item",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Dinks",
+        "exists": true
+      },
+      {
+        "ns": 10,
+        "title": "Template:Link",
+        "exists": true
+      }
+    ],
+    "images": [
+      "Advanced_Sprinkler.png",
+      "Inv_Advanced_Sprinkler.png",
+      "Full_Buff.png",
+      "Health_Regen.png",
+      "Health_Regen_1.png",
+      "Health_Regen_2.png",
+      "Health.png",
+      "Health_Max.png",
+      "Stamina_Regen.png",
+      "Stamina_Regen_1.png",
+      "Stamina_Regen_2.png",
+      "Stamina.png",
+      "Stamina_Max.png",
+      "Attack_Buff.png",
+      "Attack_Buff_1.png",
+      "Attack_Buff_2.png",
+      "Defence_Buff.png",
+      "Defence_Buff_1.png",
+      "Defence_Buff_2.png",
+      "Experience_Buff.png",
+      "Experience_Buff_1.png",
+      "Experience_Buff_2.png",
+      "Fishing_Buff.png",
+      "Fishing_Buff_1.png",
+      "Fishing_Buff_2.png",
+      "Foraging_Buff.png",
+      "Foraging_Buff_1.png",
+      "Foraging_Buff_2.png",
+      "Mining_Buff.png",
+      "Mining_Buff_1.png",
+      "Mining_Buff_2.png",
+      "Speed_Buff.png",
+      "Speed_Buff_1.png",
+      "Speed_Buff_2.png",
+      "Sickness_Debuff.png",
+      "Swimming_Buff.png",
+      "Swimming_Buff_1.png",
+      "Charged_Buff.png",
+      "Diligent_Buff.png",
+      "Sitting_Buff.png",
+      "Sleepless_Buff.png",
+      "Well_Rested_Buff.png",
+      "Fast_Health_Tick_Speed_Buff.png",
+      "Fast_Health_Tick_Speed_Buff_1.png",
+      "Cool_Buff.png",
+      "Cool_Buff_1.png",
+      "Farming_Buff.png",
+      "Farming_Buff_1.png",
+      "Farming_Buff_2.png",
+      "Inv_Dinks.png",
+      "Inv_Crafting_Table.png",
+      "Inv_Sprinkler.png",
+      "Inv_Iron_Bar.png",
+      "Inv_Old_Gear.png",
+      "Inv_Old_Spring.png",
+      "Inv_Hot_Cylinder.png",
+      "Inv_Bag_of_Cement.png",
+      "Inv_Large_Cement_Fountain.png",
+      "Farming_Plot_Layouts.png"
+    ]
+  }
+}

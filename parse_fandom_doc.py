@@ -4,8 +4,7 @@
 # @FileName : parse_fandom_doc.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-11-26 19:39
-# @UpdateTime : 2025-11-26 19:39
-
+# @UpdateTime : 2025-11-26 20:13
 
 from pyquery import PyQuery as pq
 from typing import List, Dict, Any
@@ -13,8 +12,8 @@ import json
 import os
 import datetime
 
-# SAVE_ROOT = "C:/Users/convexwf/Downloads/datasets"
-SAVE_ROOT = "data/datasets"
+SAVE_ROOT = "C:/Users/convexwf/Downloads/datasets"
+# SAVE_ROOT = "data/datasets"
 SAVE_RAW_BASE = "{SAVE_ROOT}/{THEME}/raw"
 SAVE_PARSED_BASE = "{SAVE_ROOT}/{THEME}/parsed"
 
@@ -204,10 +203,7 @@ def extract_clean_sections(html: str) -> List[Dict[str, Any]]:
                 txt = _block_to_text(sib_pq)
                 if txt:
                     content_blocks.append(txt)
-        if content_blocks:
-            sections.append(
-                {"header": header_text, "content": "\n\n".join(content_blocks)}
-            )
+        sections.append({"header": header_text, "content": "\n\n".join(content_blocks)})
 
     return sections
 
@@ -289,7 +285,11 @@ def parse_tables(html: str, section_list: list) -> list:
                 results.append(
                     {
                         "section": section_title,
-                        "section_index": section_list.index(section_title),
+                        "section_index": (
+                            section_list.index(section_title)
+                            if section_title in section_list
+                            else -1
+                        ),
                         "table": parsed_table,
                     }
                 )
@@ -317,17 +317,15 @@ def process_and_save_page(page_json: dict, out_dir: str) -> None:
     os.makedirs(os.path.join(out_dir, "infobox"), exist_ok=True)
     os.makedirs(os.path.join(out_dir, "tables"), exist_ok=True)
     os.makedirs(os.path.join(out_dir, "sections"), exist_ok=True)
-    base_indo_dict = (
-        {
-            "theme": theme,
-            "title": title,
-            "url": url,
-            "pageid": pageid,
-            "revid": revid,
-            "fetched_at": fetched_at,
-            "parsed_at": parsed_at,
-        },
-    )
+    base_indo_dict = {
+        "theme": theme,
+        "title": title,
+        "url": url,
+        "pageid": pageid,
+        "revid": revid,
+        "fetched_at": fetched_at,
+        "parsed_at": parsed_at,
+    }
 
     sections = extract_clean_sections(html)
     section_titles = [section["header"] for section in sections]
@@ -341,7 +339,7 @@ def process_and_save_page(page_json: dict, out_dir: str) -> None:
         json.dump(
             {
                 **base_indo_dict,
-                "content": {"sections": sections},
+                **{"content": {"sections": sections}},
             },
             f,
             ensure_ascii=False,
@@ -359,7 +357,7 @@ def process_and_save_page(page_json: dict, out_dir: str) -> None:
         json.dump(
             {
                 **base_indo_dict,
-                "content": {"infobox": infoboxes},
+                **{"content": {"infobox": infoboxes}},
             },
             f,
             ensure_ascii=False,
@@ -377,7 +375,7 @@ def process_and_save_page(page_json: dict, out_dir: str) -> None:
         json.dump(
             {
                 **base_indo_dict,
-                "content": {"tables": tables},
+                **{"content": {"tables": tables}},
             },
             f,
             ensure_ascii=False,
@@ -422,7 +420,7 @@ if __name__ == "__main__":
     # page_json_path = os.path.join(
     #     SAVE_RAW_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME="dinkum"),
     #     "pages",
-    #     "Airport.json",
+    #     "Milestones.json",
     # )
     # with open(page_json_path, "r", encoding="utf-8") as f:
     #     page = json.load(f)
@@ -431,13 +429,5 @@ if __name__ == "__main__":
     #     page_json=page,
     #     out_dir=SAVE_PARSED_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME="dinkum"),
     # )
-
-    # sample_html = page.get("content", {}).get("html", "")
-    # sections = extract_clean_sections_pq(sample_html)
-    # print(json.dumps(sections, ensure_ascii=False, indent=2))
-
-    # sections = extract_clean_sections(sample_html)
-    # with open("sections.json", "w", encoding="utf-8") as f:
-    #     json.dump(sections, f, ensure_ascii=False, indent=2)
 
     parse_page_content(theme="dinkum")
