@@ -9,7 +9,7 @@
 |           |-- title_1.json
 |           |-- title_2.json
 |     | -- ... |
-| --- | ------ |parsed/
+|   |-- parsed/
 |       |-- infobox/
 |           |-- title_1.json
 |           |-- title_2.json
@@ -24,7 +24,7 @@
 |           |-- ...
 ```
 
-## Crawling Fandom Wiki Data
+## 1. Crawling Fandom Wiki Data
 
 `{SUBDOMAIN}/raw/metadata/page_list.json`
 
@@ -66,6 +66,116 @@
   }
 }
 ```
+
+## 2. Parse InfoBox / Tables / Sections
+
+把抓下来的 `wikitext` 转成可处理的结构（例如 JSON 的 `infobox`、各 `section` 文本、表格数据），为后续 chunk 与结构化检索准备。
+
+Fandom 页面大量信息藏在模板/infobox/表格里；把这些结构化能大幅提高检索精确度（比如直接匹配“NPC生日”字段）。行业常用做法是先解析 wikitext，再用 parser 抽模板字段。
+
+`{SUBDOMAIN}/parsed/infobox/{TITLE}.json`
+
+```json
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T03:45:12.345678+00:00",
+  "content": {
+    "infobox": [
+        {"title": "Airport", 
+        "fields": [
+            {"label": "Type", "value": "Building"},
+            {"label": "Dimensions", "value": "5x5"},
+            ...
+        ]}
+    ]
+  }
+}
+```
+
+`{SUBDOMAIN}/parsed/tables/{TITLE}.json`
+
+```json
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T03:45:12.345678+00:00",
+  "content": {
+    "tables": [
+      {
+        "section": "Recipe[\n]",
+        "section_index": 2,
+        "table": {
+          "rows": [
+            [
+              {
+                "text": "Source",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Deed",
+                "colspan": 1,
+                "rowspan": 1
+              },
+                ...
+            ],
+            ...
+            ]
+        }
+        }
+    ]
+    }
+}
+```
+
+其中 `table.rows` 是二维数组，每个 cell 是一个包含 `text`, `colspan`, `rowspan` 的对象。`section` 和 `section_index` 标明该表格所在的章节。
+
+`{SUBDOMAIN}/parsed/sections/{TITLE}.json`
+
+```json
+{
+  "theme": "dinkum",
+  "title": "Airport",
+  "url": "https://dinkum.fandom.com/wiki/Airport",
+  "pageid": 5421,
+  "revid": 46707,
+  "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+  "parsed_at": "2025-11-29T03:45:12.345678+00:00",
+  "content": {
+    "sections": [
+      {
+        "header": "Overview",
+        "content": "The player can unlock access to the Island Reef by obtaining the Airport Deed from Fletch from Year 2 after 11 NPCs have moved in. This will put the town into 2,500,000 debt.\n\nIt can be placed anywhere in a 6x5 level area and is able to be moved by talking to Fletch about the town.\n\nThe Airport offers day trips on Sundays and is operated by Nancy."
+      },
+        ...
+    ]
+    }
+}
+```
+
+## Chunking and Embedding
+
+
+
+推荐使用：Alibaba-NLP/gte-large 或 jinaai/jina-embeddings-v3（开源免费、质量高、部署简单、RAG 最常用）。
+
+这两个目前是 开源 SOTA 级别 的文本 embedding 模型，质量几乎等于/优于 OpenAI Embedding 3。
+
+[jinaai/jina-embeddings-v3 · Hugging Face](https://huggingface.co/jinaai/jina-embeddings-v3)
+
+Alibaba GTE GitHub: https://github.com/Alibaba-NLP/GTE
+Jina Embeddings GitHub: https://github.com/jina-ai/jina-embeddings
+BGE (FlagEmbedding) GitHub: https://github.com/FlagOpen/FlagEmbedding
+MTEB Benchmark: https://huggingface.co/spaces/mteb/leaderboard
 
 ## Reference
 
