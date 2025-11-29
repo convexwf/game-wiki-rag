@@ -164,7 +164,88 @@ Fandom 页面大量信息藏在模板/infobox/表格里；把这些结构化能�
 
 ## Chunking and Embedding
 
+### chunking
 
+```json
+{
+    "theme": "dinkum",
+    "title": "Airport",
+    "url": "https://dinkum.fandom.com/wiki/Airport",
+    "pageid": 5421,
+    "revid": 46707,
+    "fetched_at": "2025-11-29T03:18:40.128808+00:00",
+    "parsed_at": "2025-11-29T03:45:12.345678+00:00",
+    "content": {
+        "chunks": [
+            {
+                "source_type": "text",
+                "section_header": "Overview",
+                "section_index": 0,
+                "paragraph_index": 0,
+                "chunk_id": "Airport-text-0000",
+                "chunk_index": 0,
+                "chunk_size": 174,
+                "content": "The player can unlock access to the Island Reef by obtaining the Airport Deed from Fletch from Year 2 after 11 NPCs have moved in. This will put the town into 2,500,000 debt."
+            },
+            {
+                "source_type": "infobox",
+                "field_label": "Type",
+                "field_value": "Building",
+                "infobox_title": "Airport",
+                "infobox_index": 0,
+                "chunk_id": "Airport-infobox-0000",
+                "chunk_index": 0,
+                "chunk_size": 14,
+                "content": "Type: Building"
+            },
+            {
+                "source_type": "table",
+                "section": "Recipe[\n]",
+                "section_index": 2,
+                "table_index": 0,
+                "chunk_type": "table_summary",
+                "col_labels": [
+                    "Source",
+                    "Deed",
+                    "Input",
+                    "Time",
+                    "Output",
+                    "Town Debt"
+                ],
+                "content": "Table under section 'Recipe[\n]' with 1 rows. Columns: Source, Deed, Input, Time, Output, Town Debt.",
+                "chunk_id": "Airport-table-0-summary"
+            },
+            {
+                "source_type": "table",
+                "section": "Recipe[\n]",
+                "section_index": 2,
+                "table_index": 0,
+                "row_index": 0,
+                "col_labels": [
+                    "Source",
+                    "Deed",
+                    "Input",
+                    "Time",
+                    "Output",
+                    "Town Debt"
+                ],
+                "chunk_type": "table_row",
+                "content": "Source: Fletch; Deed: Airport Deed; Input: Building materials required once placed 25 Gum Wood Plank 25 Palm Wood Plank 15 Bag of Cement 10 Iron Bar 10 Copper Bar 10 Quartz Crystal 5 Cloth; Time: 2 nights; Output: Airport; Town Debt: 2500000",
+                "kv": {
+                    "Source": "Fletch",
+                    "Deed": "Airport Deed",
+                    "Input": "Building materials required once placed 25 Gum Wood Plank 25 Palm Wood Plank 15 Bag of Cement 10 Iron Bar 10 Copper Bar 10 Quartz Crystal 5 Cloth",
+                    "Time": "2 nights",
+                    "Output": "Airport",
+                    "Town Debt": "2500000"
+                },
+                "chunk_id": "Airport-table-0-row-0-part-0"
+            }
+        ...
+        ]
+    }
+}
+```
 
 推荐使用：Alibaba-NLP/gte-large 或 jinaai/jina-embeddings-v3（开源免费、质量高、部署简单、RAG 最常用）。
 
@@ -176,6 +257,9 @@ Alibaba GTE GitHub: https://github.com/Alibaba-NLP/GTE
 Jina Embeddings GitHub: https://github.com/jina-ai/jina-embeddings
 BGE (FlagEmbedding) GitHub: https://github.com/FlagOpen/FlagEmbedding
 MTEB Benchmark: https://huggingface.co/spaces/mteb/leaderboard
+
+[GPU support | Docker Docs](https://docs.docker.com/desktop/features/gpu/)
+[Installing the NVIDIA Container Toolkit — NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
 
 ## Reference
 

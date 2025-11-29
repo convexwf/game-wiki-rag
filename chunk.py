@@ -4,18 +4,17 @@
 # @FileName : chunk.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-11-27 21:55
-# @UpdateTime : 2025-11-27 21:55
+# @UpdateTime : 2025-11-29 20:27
 
 import os
 import json
-import time
-import requests
 import datetime
-import random
 import re
 from typing import Optional, List, Dict, Any
 
-SAVE_ROOT = "data/datasets"
+# SAVE_ROOT = "data/datasets"
+SAVE_ROOT = "C:/Users/convexwf/Downloads/datasets"
+SAVE_RAW_BASE = "{SAVE_ROOT}/{THEME}/raw"
 SAVE_PARSED_BASE = "{SAVE_ROOT}/{THEME}/parsed"
 SAVE_EMBEDDING_BASE = "{SAVE_ROOT}/{THEME}/embedding"
 
@@ -147,6 +146,7 @@ def _split_long_text(text: str, max_tokens: int) -> list:
 
 def convert_text_to_chunks(section_list: list, title: str) -> list:
     source_type = "text"
+    title_str = title.replace(" ", "_").replace("/", "_")
 
     chunk_list = []
 
@@ -167,7 +167,7 @@ def convert_text_to_chunks(section_list: list, title: str) -> list:
                     "section_header": header,
                     "section_index": section_index,
                     "paragraph_index": para_index,
-                    "chunk_id": f"{title}-{source_type}-{len(chunk_list):04d}",
+                    "chunk_id": f"{title_str}-{source_type}-{len(chunk_list):04d}",
                     "chunk_index": len(chunk_list),
                     "chunk_size": len(para),
                     "content": para,
@@ -182,7 +182,7 @@ def convert_text_to_chunks(section_list: list, title: str) -> list:
                     "section_header": header,
                     "section_index": section_index,
                     "paragraph_index": para_index,
-                    "chunk_id": f"{title}-{source_type}-{len(chunk_list):04d}",
+                    "chunk_id": f"{title_str}-{source_type}-{len(chunk_list):04d}",
                     "chunk_index": len(chunk_list),
                     "chunk_size": len(split_chunk),
                     "content": split_chunk,
@@ -191,8 +191,9 @@ def convert_text_to_chunks(section_list: list, title: str) -> list:
     return chunk_list
 
 
-def convert_infobox_to_chunks(infobox_list: list, title: str) -> list:
+def convert_infobox_to_chunks(infobox_list: list, title: str) -> List[dict]:
     source_type = "infobox"
+    title_str = title.replace(" ", "_").replace("/", "_")
 
     chunk_list = []
 
@@ -209,7 +210,7 @@ def convert_infobox_to_chunks(infobox_list: list, title: str) -> list:
                 "field_value": field_value,
                 "infobox_title": infobox_title,
                 "infobox_index": infobox_index,
-                "chunk_id": f"{title}-{source_type}-{len(chunk_list):04d}",
+                "chunk_id": f"{title_str}-{source_type}-{len(chunk_list):04d}",
                 "chunk_index": len(chunk_list),
                 "chunk_size": len(content),
                 "content": content,
@@ -218,8 +219,9 @@ def convert_infobox_to_chunks(infobox_list: list, title: str) -> list:
     return chunk_list
 
 
-def convert_tables_to_chunks(table_list: list, title: str) -> list:
+def convert_tables_to_chunks(table_list: list, title: str) -> List[dict]:
     source_type = "table"
+    title_str = title.replace(" ", "_").replace("/", "_")
 
     chunk_list = []
 
@@ -248,7 +250,7 @@ def convert_tables_to_chunks(table_list: list, title: str) -> list:
             "chunk_type": "table_summary",
             "col_labels": headers,
             "content": summary_content,
-            "chunk_id": f"{title}-table-{table_index}-summary",
+            "chunk_id": f"{title_str}-{source_type}-{table_index}-summary",
         }
         chunk_list.append(summary_chunk)
 
@@ -297,14 +299,16 @@ def convert_tables_to_chunks(table_list: list, title: str) -> list:
                         "chunk_type": "table_row",
                         "content": sentence,
                         "kv": kv,
-                        "chunk_id": f"{title}-table-{table_index}-row-{row_idx}-part-{si}",
+                        "chunk_id": f"{title_str}-{source_type}-{table_index:04d}-row-{row_idx:04d}-part-{si:04d}",
                     }
                 )
     return chunk_list
 
 
-def extract_chunks_from_page(theme: str, title: str) -> list:
+def extract_chunks_from_page(theme: str, title: str) -> List[dict]:
     save_parsed_dir = SAVE_PARSED_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME=theme)
+    save_embedding_dir = SAVE_EMBEDDING_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME=theme)
+    save_chunks_dir = os.path.join(save_embedding_dir, "chunks")
 
     save_parsed_sections_path = os.path.join(
         save_parsed_dir, "sections", f"{title.replace('/', '_').replace(' ', '_')}.json"
@@ -319,7 +323,8 @@ def extract_chunks_from_page(theme: str, title: str) -> list:
     chunk_list = []
     if os.path.exists(save_parsed_sections_path):
         with open(save_parsed_sections_path, "r", encoding="utf-8") as f:
-            sections_json = json.load(f).get("content", {})
+            page_json = json.load(f)
+            sections_json = page_json.get("content", {})
         text_chunks = convert_text_to_chunks(sections_json.get("sections", []), title)
         chunk_list.extend(text_chunks)
     if os.path.exists(save_parsed_infobox_path):
@@ -334,25 +339,76 @@ def extract_chunks_from_page(theme: str, title: str) -> list:
             tables_json = json.load(f).get("content", {})
         table_chunks = convert_tables_to_chunks(tables_json.get("tables", []), title)
         chunk_list.extend(table_chunks)
-    with open("sample_page_chunks.json", "w", encoding="utf-8") as fp:
-        json.dump(chunk_list, fp, ensure_ascii=False, indent=2)
+
+    theme = page_json.get("theme")
+    title = page_json.get("title")
+    url = page_json.get("url")
+    pageid = page_json.get("pageid")
+    revid = page_json.get("revid")
+    fetched_at = page_json.get("fetched_at")
+    chunked_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+    os.makedirs(save_chunks_dir, exist_ok=True)
+    save_chunks_path = os.path.join(
+        save_chunks_dir, f"{title.replace('/', '_').replace(' ', '_')}.json"
+    )
+    with open(save_chunks_path, "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "theme": theme,
+                "title": title,
+                "url": url,
+                "pageid": pageid,
+                "revid": revid,
+                "fetched_at": fetched_at,
+                "chunked_at": chunked_at,
+                "chunk_count": len(chunk_list),
+                "chunks": chunk_list,
+            },
+            f,
+            ensure_ascii=False,
+            indent=2,
+        )
+
+
+def count_chunks_in_page(theme: str, title: str) -> int:
+    save_embedding_dir = SAVE_EMBEDDING_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME=theme)
+    save_chunks_dir = os.path.join(save_embedding_dir, "chunks")
+
+    save_chunks_path = os.path.join(
+        save_chunks_dir, f"{title.replace('/', '_').replace(' ', '_')}.json"
+    )
+
+    if os.path.exists(save_chunks_path):
+        with open(save_chunks_path, "r", encoding="utf-8") as f:
+            chunks_json = json.load(f)
+            return chunks_json.get("chunk_count", 0)
+    return 0
 
 
 if __name__ == "__main__":
-    # Example usage
-    # sample_page_path = os.path.join(SAVE_ROOT, "dinkum/parsed/sections/Airport.json")
-    # with open(sample_page_path, "r", encoding="utf-8") as f:
-    #     page_json = json.load(f)
 
-    # title = page_json.get("title", "")
+    # extract_chunks_from_page("dinkum", "Airport")
+    theme = "dinkum"
+    save_theme_dir = SAVE_RAW_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME=theme)
+    metadata_dir = os.path.join(save_theme_dir, "metadata")
+    page_content_dir = os.path.join(save_theme_dir, "pages")
 
-    # text_chunks = convert_text_to_chunks(
-    #     page_json.get("content", {}).get("sections", []), title
-    # )
-    # infobox_chunks = convert_infobox_to_chunks(
-    #     page_json.get("content", {}).get("infoboxes", []), title
-    # )
+    # Check if metadata directory exists
+    if not os.path.exists(metadata_dir):
+        print(f"Metadata directory does not exist: {metadata_dir}")
+        os.exit(1)
 
-    # with open("sample_page_chunks.json", "w", encoding="utf-8") as f:
-    #     json.dump(infobox_chunks, f, ensure_ascii=False, indent=2)
-    extract_chunks_from_page("dinkum", "Airport")
+    with open(f"{metadata_dir}/page_list.json", "r", encoding="utf-8") as f:
+        page_list_data = json.load(f)
+
+    # for title in page_list_data.get("pages", []):
+    #     print(f"Processing page: {title}")
+    #     extract_chunks_from_page(theme, title)
+
+    sum_chunk_count = 0
+    for title in page_list_data.get("pages", []):
+        chunk_count = count_chunks_in_page(theme, title)
+        print(f"Page: {title}, Chunk Count: {chunk_count}")
+        sum_chunk_count += chunk_count
+    print(f"Total Chunks in Theme '{theme}': {sum_chunk_count}")

@@ -1,0 +1,302 @@
+[
+  {
+    "source_type": "text",
+    "section_header": "Overview",
+    "section_index": 0,
+    "paragraph_index": 0,
+    "chunk_id": "Airport-text-0000",
+    "chunk_index": 0,
+    "chunk_size": 174,
+    "content": "The player can unlock access to the Island Reef by obtaining the Airport Deed from Fletch from Year 2 after 11 NPCs have moved in. This will put the town into 2,500,000 debt."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Overview",
+    "section_index": 0,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0001",
+    "chunk_index": 1,
+    "chunk_size": 106,
+    "content": "It can be placed anywhere in a 6x5 level area and is able to be moved by talking to Fletch about the town."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Overview",
+    "section_index": 0,
+    "paragraph_index": 2,
+    "chunk_id": "Airport-text-0002",
+    "chunk_index": 2,
+    "chunk_size": 65,
+    "content": "The Airport offers day trips on Sundays and is operated by Nancy."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Deed[\n]",
+    "section_index": 1,
+    "paragraph_index": 0,
+    "chunk_id": "Airport-text-0003",
+    "chunk_index": 3,
+    "chunk_size": 82,
+    "content": "The Airport Deed is acquired from Fletch from Year 2 after all NPCs have moved in."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Deed[\n]",
+    "section_index": 1,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0004",
+    "chunk_index": 4,
+    "chunk_size": 185,
+    "content": "Fletch will give the player the deed to decide where to place it. Construction will not start until all the required materials have been placed inside the deposit box on the build site."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Deed[\n]",
+    "section_index": 1,
+    "paragraph_index": 2,
+    "chunk_id": "Airport-text-0005",
+    "chunk_index": 5,
+    "chunk_size": 76,
+    "content": "There is a donation box in the Base Tent/Town Hall to pay off the Town Debt."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Deed[\n]",
+    "section_index": 1,
+    "paragraph_index": 3,
+    "chunk_id": "Airport-text-0006",
+    "chunk_index": 6,
+    "chunk_size": 77,
+    "content": "All debts need to be paid off in full before another deed can be applied for."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Deed[\n]",
+    "section_index": 1,
+    "paragraph_index": 4,
+    "chunk_id": "Airport-text-0007",
+    "chunk_index": 7,
+    "chunk_size": 63,
+    "content": "After construction commences it will take 2 nights to complete."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Recipe[\n]",
+    "section_index": 2,
+    "paragraph_index": 0,
+    "chunk_id": "Airport-text-0008",
+    "chunk_index": 8,
+    "chunk_size": 108,
+    "content": "Building materials required once placed. Select Track Recipe Requirements for them to appear in the Journal."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Going Up[\n]",
+    "section_index": 3,
+    "paragraph_index": 0,
+    "chunk_id": "Airport-text-0009",
+    "chunk_index": 9,
+    "chunk_size": 111,
+    "content": "To travel to Island Reef, a  Boarding Pass must be purchased at the Airport from Nancy on a Sunday for 250,000."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Going Up[\n]",
+    "section_index": 3,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0010",
+    "chunk_index": 10,
+    "chunk_size": 57,
+    "content": "There are two posters in the airship on the Pilot's door:"
+  },
+  {
+    "source_type": "text",
+    "section_header": "Going Up[\n]",
+    "section_index": 3,
+    "paragraph_index": 2,
+    "chunk_id": "Airport-text-0011",
+    "chunk_index": 11,
+    "chunk_size": 40,
+    "content": "- Top: Crew Only\n- Bottom: Boarding Pass"
+  },
+  {
+    "source_type": "text",
+    "section_header": "Going Up[\n]",
+    "section_index": 3,
+    "paragraph_index": 3,
+    "chunk_id": "Airport-text-0012",
+    "chunk_index": 12,
+    "chunk_size": 359,
+    "content": "With a boarding pass in the player's inventory, activate the airship flight by selecting \"Use\" on the Pilot's door. Items, such as storage boxes, may not be placed in the airship, but large carriable items that are dropped on the floor will stay in the airship while travelling. The player can thus drop any Aquamarines in the airship to bring back with them."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Moving a Building[]",
+    "section_index": 4,
+    "paragraph_index": 0,
+    "chunk_id": "Airport-text-0013",
+    "chunk_index": 13,
+    "chunk_size": 96,
+    "content": "To move a building, visit Fletch, select Lets talk about the town and I want to move a building."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Moving a Building[]",
+    "section_index": 4,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0014",
+    "chunk_index": 14,
+    "chunk_size": 197,
+    "content": "- The deed list provided is for the buildings currently in the town. Select the one to relocate. - Relocating a building will put the town 25,000 in debt. - Place the deed down in the new location."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Moving a Building[]",
+    "section_index": 4,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0015",
+    "chunk_index": 15,
+    "chunk_size": 349,
+    "content": "(Note: The new building placement cannot occupy the same area as the current building so the player must move the building to a vacant spot large enough for it first, then move it again if they wanted to move a building 1 tile or so over.)\n- Remove all carriables from inside a building before moving, otherwise these items will be left in the void."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Moving a Building[]",
+    "section_index": 4,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0016",
+    "chunk_index": 16,
+    "chunk_size": 343,
+    "content": "- To move the host's house, speak to Fletch \"About my house ...\". Refer to House for more information. - Furniture and placed items inside the house/guest house do not rotate with a new orientation. - The building will be moved over night. - No additional materials are required. - All the materials are here. Construction will start tomorrow."
+  },
+  {
+    "source_type": "text",
+    "section_header": "Moving a Building[]",
+    "section_index": 4,
+    "paragraph_index": 1,
+    "chunk_id": "Airport-text-0017",
+    "chunk_index": 17,
+    "chunk_size": 104,
+    "content": "- If a building is already being relocated, this needs to conclude before another building can be moved."
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Type",
+    "field_value": "Building",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0000",
+    "chunk_index": 0,
+    "chunk_size": 14,
+    "content": "Type: Building"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Dimensions",
+    "field_value": "6x5",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0001",
+    "chunk_index": 1,
+    "chunk_size": 15,
+    "content": "Dimensions: 6x5"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Open Hours",
+    "field_value": "Sunday",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0002",
+    "chunk_index": 2,
+    "chunk_size": 18,
+    "content": "Open Hours: Sunday"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Occupants",
+    "field_value": "Nancy",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0003",
+    "chunk_index": 3,
+    "chunk_size": 16,
+    "content": "Occupants: Nancy"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Source",
+    "field_value": "Fletch\nAirport Deed",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0004",
+    "chunk_index": 4,
+    "chunk_size": 27,
+    "content": "Source: Fletch\nAirport Deed"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Deed Price",
+    "field_value": "2,500,000",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0005",
+    "chunk_index": 5,
+    "chunk_size": 21,
+    "content": "Deed Price: 2,500,000"
+  },
+  {
+    "source_type": "infobox",
+    "field_label": "Update",
+    "field_value": "Summer Sun Update",
+    "infobox_title": "Airport",
+    "infobox_index": 0,
+    "chunk_id": "Airport-infobox-0006",
+    "chunk_index": 6,
+    "chunk_size": 25,
+    "content": "Update: Summer Sun Update"
+  },
+  {
+    "source_type": "table",
+    "section": "Recipe[\n]",
+    "section_index": 2,
+    "table_index": 0,
+    "chunk_type": "table_summary",
+    "col_labels": [
+      "Source",
+      "Deed",
+      "Input",
+      "Time",
+      "Output",
+      "Town Debt"
+    ],
+    "content": "Table under section 'Recipe[\n]' with 1 rows. Columns: Source, Deed, Input, Time, Output, Town Debt.",
+    "chunk_id": "Airport-table-0-summary"
+  },
+  {
+    "source_type": "table",
+    "section": "Recipe[\n]",
+    "section_index": 2,
+    "table_index": 0,
+    "row_index": 0,
+    "col_labels": [
+      "Source",
+      "Deed",
+      "Input",
+      "Time",
+      "Output",
+      "Town Debt"
+    ],
+    "chunk_type": "table_row",
+    "content": "Source: Fletch; Deed: Airport Deed; Input: Building materials required once placed 25 Gum Wood Plank 25 Palm Wood Plank 15 Bag of Cement 10 Iron Bar 10 Copper Bar 10 Quartz Crystal 5 Cloth; Time: 2 nights; Output: Airport; Town Debt: 2500000",
+    "kv": {
+      "Source": "Fletch",
+      "Deed": "Airport Deed",
+      "Input": "Building materials required once placed 25 Gum Wood Plank 25 Palm Wood Plank 15 Bag of Cement 10 Iron Bar 10 Copper Bar 10 Quartz Crystal 5 Cloth",
+      "Time": "2 nights",
+      "Output": "Airport",
+      "Town Debt": "2500000"
+    },
+    "chunk_id": "Airport-table-0-row-0-part-0"
+  }
+]

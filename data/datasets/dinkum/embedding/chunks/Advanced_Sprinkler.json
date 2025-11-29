@@ -1,0 +1,164 @@
+{
+  "theme": "dinkum",
+  "title": "Advanced Sprinkler",
+  "url": "https://dinkum.fandom.com/wiki/Advanced_Sprinkler",
+  "pageid": 1311,
+  "revid": 47193,
+  "fetched_at": "2025-11-29T03:18:33.922265+00:00",
+  "chunked_at": "2025-12-02T04:38:12.055000+00:00",
+  "chunk_count": 12,
+  "chunks": [
+    {
+      "source_type": "text",
+      "section_header": "Overview",
+      "section_index": 0,
+      "paragraph_index": 0,
+      "chunk_id": "Advanced_Sprinkler-text-0000",
+      "chunk_index": 0,
+      "chunk_size": 116,
+      "content": "The Advanced Sprinkler can be made at the Crafting Table after obtaining the Irrigation Licence Level 2 from Fletch."
+    },
+    {
+      "source_type": "text",
+      "section_header": "Overview",
+      "section_index": 0,
+      "paragraph_index": 1,
+      "chunk_id": "Advanced_Sprinkler-text-0001",
+      "chunk_index": 1,
+      "chunk_size": 144,
+      "content": "The Advanced Sprinkler is a passive tool used in Farming. See the Plot Chart image for a visual layout of the Water Tank and Advanced Sprinkler."
+    },
+    {
+      "source_type": "text",
+      "section_header": "Usage[\n]",
+      "section_index": 2,
+      "paragraph_index": 0,
+      "chunk_id": "Advanced_Sprinkler-text-0002",
+      "chunk_index": 2,
+      "chunk_size": 222,
+      "content": "It waters in a 5x5 area around itself covering 24 tiles. Needs a Water Tank to operate. Can be used to water grass tiles to make grass tufts grow. The sprinkler only operates the first two hours of the morning, 7am to 9am."
+    },
+    {
+      "source_type": "text",
+      "section_header": "Farm Plot Chart[\n]",
+      "section_index": 3,
+      "paragraph_index": 0,
+      "chunk_id": "Advanced_Sprinkler-text-0003",
+      "chunk_index": 3,
+      "chunk_size": 208,
+      "content": "There are many different ways to lay out farming plots to utilise space or aesthetics. The player can lay out their farm plots however they want. Here are some different ones to help give an idea for layouts."
+    },
+    {
+      "source_type": "infobox",
+      "field_label": "Type",
+      "field_value": "Equipment",
+      "infobox_title": "Advanced Sprinkler",
+      "infobox_index": 0,
+      "chunk_id": "Advanced_Sprinkler-infobox-0000",
+      "chunk_index": 0,
+      "chunk_size": 15,
+      "content": "Type: Equipment"
+    },
+    {
+      "source_type": "infobox",
+      "field_label": "Source",
+      "field_value": "Irrigation Licence Level 2\nCrafting",
+      "infobox_title": "Advanced Sprinkler",
+      "infobox_index": 0,
+      "chunk_id": "Advanced_Sprinkler-infobox-0001",
+      "chunk_index": 1,
+      "chunk_size": 43,
+      "content": "Source: Irrigation Licence Level 2\nCrafting"
+    },
+    {
+      "source_type": "infobox",
+      "field_label": "Base Selling Price",
+      "field_value": "36,788",
+      "infobox_title": "Advanced Sprinkler",
+      "infobox_index": 0,
+      "chunk_id": "Advanced_Sprinkler-infobox-0002",
+      "chunk_index": 2,
+      "chunk_size": 26,
+      "content": "Base Selling Price: 36,788"
+    },
+    {
+      "source_type": "infobox",
+      "field_label": "Stackable",
+      "field_value": "Yes",
+      "infobox_title": "Advanced Sprinkler",
+      "infobox_index": 0,
+      "chunk_id": "Advanced_Sprinkler-infobox-0003",
+      "chunk_index": 3,
+      "chunk_size": 14,
+      "content": "Stackable: Yes"
+    },
+    {
+      "source_type": "table",
+      "section": "Recipe[\n]",
+      "section_index": 1,
+      "table_index": 0,
+      "chunk_type": "table_summary",
+      "col_labels": [
+        "Source",
+        "Input",
+        "Output"
+      ],
+      "content": "Table under section 'Recipe[\n]' with 1 rows. Columns: Source, Input, Output.",
+      "chunk_id": "Advanced_Sprinkler-table-0-summary"
+    },
+    {
+      "source_type": "table",
+      "section": "Recipe[\n]",
+      "section_index": 1,
+      "table_index": 0,
+      "row_index": 0,
+      "col_labels": [
+        "Source",
+        "Input",
+        "Output"
+      ],
+      "chunk_type": "table_row",
+      "content": "Source: Crafting Table; Input: 1 Sprinkler 5 Iron Bar 4 Old Gear 4 Old Spring 1 Hot Cylinder; Output: 1 Advanced Sprinkler",
+      "kv": {
+        "Source": "Crafting Table",
+        "Input": "1 Sprinkler 5 Iron Bar 4 Old Gear 4 Old Spring 1 Hot Cylinder",
+        "Output": "1 Advanced Sprinkler"
+      },
+      "chunk_id": "Advanced_Sprinkler-table-0-row-0-part-0"
+    },
+    {
+      "source_type": "table",
+      "section": "Usage[\n]",
+      "section_index": 2,
+      "table_index": 1,
+      "chunk_type": "table_summary",
+      "col_labels": [
+        "Source",
+        "Input",
+        "Output"
+      ],
+      "content": "Table under section 'Usage[\n]' with 1 rows. Columns: Source, Input, Output.",
+      "chunk_id": "Advanced_Sprinkler-table-1-summary"
+    },
+    {
+      "source_type": "table",
+      "section": "Usage[\n]",
+      "section_index": 2,
+      "table_index": 1,
+      "row_index": 0,
+      "col_labels": [
+        "Source",
+        "Input",
+        "Output"
+      ],
+      "chunk_type": "table_row",
+      "content": "Source: Crafting Table; Input: 15 Bag of Cement 1 Advanced Sprinkler; Output: 1 Large Cement Fountain",
+      "kv": {
+        "Source": "Crafting Table",
+        "Input": "15 Bag of Cement 1 Advanced Sprinkler",
+        "Output": "1 Large Cement Fountain"
+      },
+      "chunk_id": "Advanced_Sprinkler-table-1-row-0-part-0"
+    }
+  ]
+}
