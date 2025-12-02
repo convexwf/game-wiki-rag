@@ -4,7 +4,7 @@
 # @FileName : main.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-11-22 11:12
-# @UpdateTime : 2025-11-26 19:39
+# @UpdateTime : 2025-12-02 15:52
 
 import os
 import json
@@ -13,6 +13,7 @@ import requests
 import datetime
 import random
 import mwparserfromhell
+from fetch_dandom_api import fetch_all_pages, fetch_batch_page_contents
 from pyquery import PyQuery as pq
 
 SAVE_ROOT = "C:/Users/convexwf/Downloads/datasets"
@@ -165,26 +166,28 @@ def extract_clean_text_pq(html: str):
 
 
 if __name__ == "__main__":
+
+    fetch_all_pages("necesse")
     # fetch_all_pages("dinkum")
     # fetch_batch_page_contents("dinkum")
 
-    page_json_path = os.path.join(
-        SAVE_RAW_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME="dinkum"),
-        "pages",
-        "Airport.json",
-    )
-    with open(page_json_path, "r", encoding="utf-8") as f:
-        page = json.load(f)
+    # page_json_path = os.path.join(
+    #     SAVE_RAW_BASE.format(SAVE_ROOT=SAVE_ROOT, THEME="dinkum"),
+    #     "pages",
+    #     "Airport.json",
+    # )
+    # with open(page_json_path, "r", encoding="utf-8") as f:
+    #     page = json.load(f)
 
-    wikitext = page.get("content", {}).get("html", "")
-    # print(wikitext)
-    # infobox = parse_portable_infobox(wikitext)
-    # print(infobox)
-    tables = parse_tables(wikitext)
-    with open("tables.json", "w", encoding="utf-8") as f:
-        json.dump(tables, f, ensure_ascii=False, indent=2)
-    print(tables)
-    # sections = extract_clean_text_pq(wikitext)
-    # print(sections)
-    # infobox = parse_portable_infobox(wikitext)
-    # print(infobox)
+    # wikitext = page.get("content", {}).get("html", "")
+    # # print(wikitext)
+    # # infobox = parse_portable_infobox(wikitext)
+    # # print(infobox)
+    # tables = parse_tables(wikitext)
+    # with open("tables.json", "w", encoding="utf-8") as f:
+    #     json.dump(tables, f, ensure_ascii=False, indent=2)
+    # print(tables)
+    # # sections = extract_clean_text_pq(wikitext)
+    # # print(sections)
+    # # infobox = parse_portable_infobox(wikitext)
+    # # print(infobox)

@@ -247,6 +247,41 @@ Fandom 页面大量信息藏在模板/infobox/表格里；把这些结构化能�
 }
 ```
 
+## 配置（dynaconf）
+
+- 项目已添加 `settings.toml`，用于管理不同主题对应的 MediaWiki API URL。
+- 优先级：函数参数 -> 环境变量 `RAG_THEME` -> `settings.toml` 中的 `default_theme`。
+- 快速使用示例（临时切换主题）：
+
+```bash
+# Linux / macOS
+export RAG_THEME=necesse
+python main.py
+
+# Windows PowerShell
+$env:RAG_THEME = 'necesse'
+python main.py
+```
+
+配置文件位置：项目根目录的 `settings.toml`，示例条目：
+
+```toml
+[default]
+default_theme = "dinkum"
+
+[default.wiki_urls]
+dinkum = "https://dinkum.fandom.com/w/api.php"
+necesse = "https://necesse.fandom.com/w/api.php"
+```
+
+依赖：在 `requirements.txt` 中添加了 `dynaconf`，运行前请安装依赖：
+
+```bash
+pip install -r requirements.txt
+```
+
+代码入口示例：`fetch_mediawiki_api.py` 中提供 `get_mediawiki_api_url(theme=None, subdomain=None)` 用于获取主题对应的 API URL。
+
 推荐使用：Alibaba-NLP/gte-large 或 jinaai/jina-embeddings-v3（开源免费、质量高、部署简单、RAG 最常用）。
 
 这两个目前是 开源 SOTA 级别 的文本 embedding 模型，质量几乎等于/优于 OpenAI Embedding 3。
