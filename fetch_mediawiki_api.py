@@ -4,7 +4,7 @@
 # @FileName : fetch_mediawiki_api.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-12-02 15:52
-# @UpdateTime : 2025-12-02 15:52
+# @UpdateTime : 2025-12-03 16:38
 
 import os
 import json
@@ -12,7 +12,7 @@ import time
 import requests
 import datetime
 import random
-from config import settings, get_api_endpoint, get_page_api_url
+from settings import SETTINGS, get_theme_metadata_path
 
 
 def connect_mediawiki_api(url: str, params: dict) -> dict:
@@ -26,53 +26,74 @@ def connect_mediawiki_api(url: str, params: dict) -> dict:
     Returns:
         dict: The JSON response from the API.
     """
-    for attempt in range(settings.default.connect_max_retry):
+    for attempt in range(SETTINGS.NETWORK.connect_max_retry):
         try:
             response = requests.get(
-                url, params=params, timeout=settings.default.connect_timeout_sec
+                url, params=params, timeout=SETTINGS.NETWORK.connect_timeout_sec
             )
             response.raise_for_status()
             return response.json()
         except requests.RequestException as e:
             print(
-                f"⚠ API request error, retry {attempt+1}/{settings.default.connect_max_retry}: {e}"
+                f"⚠ API request error, retry {attempt+1}/{SETTINGS.NETWORK.connect_max_retry}: {e}"
             )
         finally:
             time.sleep(random.uniform(0.1, 1.0))  # Random sleep to avoid rate limiting
     raise Exception("✘ Failed to fetch API after retries.")
 
 
-# Default: try to get theme-specific wiki url mapping from settings
-def get_mediawiki_api_url(
-    theme: str | None = None, subdomain: str | None = None
-) -> str:
-    """Return the full MediaWiki API URL for a given theme or subdomain.
-
-    Priority:
-    1. explicit `subdomain` -> build using template
-    2. theme-specific URL in `settings.wiki_urls`
-    3. settings.default_theme mapping
-    4. fallback template
+def fetch_all_pages(theme: str) -> None:
     """
-    # 1: explicit subdomain
-    if subdomain:
-        return f"https://{subdomain}/w/api.php"
+    Fetch all pages for a given theme and save metadata and raw content.
 
-    # 2 & 3: from settings (prefer explicit API endpoint from config)
-    theme_to_use = (
-        theme or os.environ.get("RAG_THEME") or getattr(settings, "default_theme", None)
-    )
-    if subdomain:
-        return f"https://{subdomain}/w/api.php"
+    Parameters:
+        theme (str): The theme/subdomain to fetch pages from.
+    """
+    URL_SETTINGS = SETTINGS.get(theme).WIKI_URLS
 
-    if theme_to_use:
-        ep = get_api_endpoint(theme_to_use)
-        if ep:
-            return ep
+    url = URL_SETTINGS.api_endpoint
+    metadata_dir = get_theme_metadata_path(theme)
 
-    # fallback to a template that callers can format
-    return "https://{SUBDOMAIN}/w/api.php"
+    print(f"Connecting to Fandom API at: {url}")
+
+    params = {
+        "action": "query",
+        "list": "allpages",
+        "aplimit": "max",
+        "format": "json",
+    }
+
+    pages = []
+    continue_token = None
+
+    while True:
+        if continue_token:
+            params.update(continue_token)
+
+        data = connect_mediawiki_api(url, params)
+
+        batch = [p["title"] for p in data["query"]["allpages"]]
+        pages.extend(batch)
+
+        print(f"Fetched {len(batch)} pages, total so far: {len(pages)}")
+
+        if "continue" in data:
+            continue_token = data["continue"]
+        else:
+            break
+
+    # Save page list
+    save_data = {
+        "theme": theme,
+        "url": url,
+        "total_pages": len(pages),
+        "pages": pages,
+        "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    }
+    with open(f"{metadata_dir}/page_list.json", "w", encoding="utf-8") as f:
+        json.dump(save_data, f, ensure_ascii=False, indent=2)
 
 
-# Backwards-compatible module-level constant (may contain template)
-MEDIAWIKI_API_BASE = get_mediawiki_api_url()
+if __name__ == "__main__":
+    theme = "necesse"
+    fetch_all_pages(theme)

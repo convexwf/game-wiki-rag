@@ -4,16 +4,18 @@
 # @FileName : main.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-11-22 11:12
-# @UpdateTime : 2025-12-02 15:52
+# @UpdateTime : 2025-12-03 16:38
 
 import os
 import json
 import time
-import requests
+
+# import requests
 import datetime
 import random
-import mwparserfromhell
-from fetch_dandom_api import fetch_all_pages, fetch_batch_page_contents
+
+# import mwparserfromhell
+from fetch_fandom_api import fetch_all_pages, fetch_batch_page_contents
 from pyquery import PyQuery as pq
 
 SAVE_ROOT = "C:/Users/convexwf/Downloads/datasets"
@@ -167,7 +169,11 @@ def extract_clean_text_pq(html: str):
 
 if __name__ == "__main__":
 
-    fetch_all_pages("necesse")
+    from settings import SETTINGS
+
+    print(SETTINGS.to_dict())
+
+    # fetch_all_pages("necesse")
     # fetch_all_pages("dinkum")
     # fetch_batch_page_contents("dinkum")
 
