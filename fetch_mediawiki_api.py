@@ -4,7 +4,7 @@
 # @FileName : fetch_mediawiki_api.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-12-02 15:52
-# @UpdateTime : 2025-12-03 16:38
+# @UpdateTime : 2025-12-09 16:44
 
 import os
 import json
@@ -12,7 +12,7 @@ import time
 import requests
 import datetime
 import random
-from settings import SETTINGS, get_theme_metadata_path
+from settings import SETTINGS, get_theme_metadata_path, get_theme_raw_pages_path
 
 
 def connect_mediawiki_api(url: str, params: dict) -> dict:
@@ -91,6 +91,58 @@ def fetch_all_pages(theme: str) -> None:
         "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
     }
     with open(f"{metadata_dir}/page_list.json", "w", encoding="utf-8") as f:
+        json.dump(save_data, f, ensure_ascii=False, indent=2)
+
+
+def fetch_page_content(theme: str, title: str) -> dict:
+    """
+    Fetch the wikitext content of a single page with retries.
+
+    Parameters:
+        theme (str): The theme/subdomain.
+        title (str): The title of the page.
+
+    Returns:
+        dict: The JSON response containing the page content.
+    """
+    URL_SETTINGS = SETTINGS.get(theme).WIKI_URLS
+    url = URL_SETTINGS.page_api_endpoint.format(page_title=title.replace(" ", "_"))
+    page_content_dir = get_theme_raw_pages_path(theme)
+
+    params = {
+        "action": "parse",
+        "page": title,
+        "prop": "wikitext|text|categories|links|templates|images|revid",
+        "redirects": True,
+        "format": "json",
+        "formatversion": 2,
+    }
+    page_content = connect_mediawiki_api(url, params)
+
+    save_data = {
+        "theme": theme,
+        "title": title,
+        "url": url,
+        "pageid": page_content.get("parse", {}).get("pageid"),
+        "revid": page_content.get("parse", {}).get("revid"),
+        "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "content": {
+            "wikitext": page_content.get("parse", {}).get("wikitext"),
+            "html": page_content.get("parse", {}).get("text"),
+        },
+        "metadata": {
+            "categories": page_content.get("parse", {}).get("categories"),
+            "links": page_content.get("parse", {}).get("links"),
+            "templates": page_content.get("parse", {}).get("templates"),
+            "images": page_content.get("parse", {}).get("images"),
+        },
+    }
+
+    with open(
+        f"{page_content_dir}/{title.replace('/', '_').replace(' ', '_')}.json",
+        "w",
+        encoding="utf-8",
+    ) as f:
         json.dump(save_data, f, ensure_ascii=False, indent=2)
 
 

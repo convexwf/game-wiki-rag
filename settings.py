@@ -4,7 +4,7 @@
 # @FileName : settings.py
 # @Author : convexwf@gmail.com
 # @CreateDate : 2025-12-03 16:38
-# @UpdateTime : 2025-12-03 16:38
+# @UpdateTime : 2025-12-09 16:44
 
 """
 Central configuration utilities for the RAG project.
@@ -99,7 +99,7 @@ def get_theme_raw_pages_path(theme: str) -> str:
 
     Convention used in this repo: <root>/<theme>/raw/pages
     """
-    return join_root(theme, "raw", "pages")
+    return ensure_dir(join_root(theme, "raw", "pages"))
 
 
 def get_theme_parsed_section_path(theme: str, section: str) -> str:
