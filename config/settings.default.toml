@@ -18,4 +18,3 @@ page_api_endpoint = "https://dinkum.fandom.com/wiki/{page_title}"
 [necesse.wiki_urls]
 wiki_type = "MediaWiki"
 api_endpoint = "https://necessewiki.com/mediawiki/api.php"
-page_api_endpoint = "https://necessewiki.com/{page_title}"
